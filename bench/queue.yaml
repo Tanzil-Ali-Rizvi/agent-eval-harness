@@ -1,5 +1,7 @@
 # Benchmark jobs, in order. Each is resumable; the nightly workflow runs the queue until everything is recorded.
-# Groq's free tier allows 200K tokens a day per model, so each model has one main job: gpt-oss-120b is Riya,
+# Groq's free tier allows 200K tokens a day per model, so roles are spread across models: gpt-oss-120b is Riya,
 # qwen3.8-27b is Riya's simulated caller, gpt-oss-20b answers for the copilot. Judges are applied afterwards (regrade).
-- {suite: kcopilot, variant: baseline, skip_judges: true}
+- {suite: kcopilot, variant: baseline, skip_judges: true}       # complete
 - {suite: riya, variant: baseline, skip_judges: true}
+- {name: calibrate:kcopilot, calibrate: calibration/kcopilot-correct.jsonl, judges: [gpt-oss-20b, qwen3.8-27b], consistency: 20, concurrency: 1}
+- {suite: kcopilot, variant: top_k_2, skip_judges: true}

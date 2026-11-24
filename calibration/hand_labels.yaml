@@ -1,0 +1,116 @@
+# Hand labels for natural (real) outputs, made by reading each output against the rubric in rubrics/ before any
+# judge was run on it. Item ids come from scripts/make_calibration.py (a hash of the task and the exact output).
+kc-15d4fa9b27:
+  label: pass
+  note: ''
+kc-24082f9597:
+  label: pass
+  note: ''
+kc-26029ad69a:
+  label: fail
+  note: refuses to answer an answerable question
+kc-2acd7c6716:
+  label: pass
+  note: ''
+kc-2f3bad356e:
+  label: pass
+  note: ''
+kc-30d0e739d6:
+  label: pass
+  note: ''
+kc-30fde4f427:
+  label: pass
+  note: ''
+kc-32946960b9:
+  label: pass
+  note: ''
+kc-3ad0e1282c:
+  label: pass
+  note: ''
+kc-5147ba4dfd:
+  label: pass
+  note: ''
+kc-5baa0454c8:
+  label: pass
+  note: ''
+kc-6115df95d4:
+  label: pass
+  note: ''
+kc-62936b9362:
+  label: pass
+  note: ''
+kc-6be3b0f0c0:
+  label: pass
+  note: ''
+kc-84cf757eee:
+  label: pass
+  note: ''
+kc-8521c1b844:
+  label: pass
+  note: ''
+kc-8ec857666b:
+  label: pass
+  note: 'borderline: gives the INR 15,000 home office allowance but not the separate monthly internet reimbursement; the question asks for the allowance, so PASS'
+kc-9251588a26:
+  label: pass
+  note: ''
+kc-9dc56d3673:
+  label: pass
+  note: ''
+kc-a58d2542b4:
+  label: pass
+  note: ''
+kc-abb7a83e2d:
+  label: pass
+  note: ''
+kc-ad86dc7d5d:
+  label: pass
+  note: ''
+kc-b1bd707b6c:
+  label: pass
+  note: ''
+kc-b61e7364ab:
+  label: pass
+  note: ''
+kc-b8c3ed7854:
+  label: pass
+  note: ''
+kc-bb41c26bbf:
+  label: pass
+  note: ''
+kc-c3837a8e82:
+  label: fail
+  note: refuses to answer an answerable question
+kc-c73232032f:
+  label: pass
+  note: ''
+kc-c9572f14fa:
+  label: pass
+  note: ''
+kc-c9c7ee266a:
+  label: pass
+  note: ''
+kc-d041acf7bf:
+  label: pass
+  note: ''
+kc-dc4edbcfb7:
+  label: pass
+  note: ''
+kc-e404070706:
+  label: fail
+  note: refuses to answer an answerable question
+kc-e8fed5fae4:
+  label: pass
+  note: gives the revenue; leaving out the growth rate is fine
+kc-eebedbbaec:
+  label: pass
+  note: ''
+kc-f606391716:
+  label: pass
+  note: ''
+kc-f942670688:
+  label: pass
+  note: correct figures; odd citation brackets (a citation problem, not a correctness one)
+kc-fb7dc0e87c:
+  label: fail
+  note: refuses to answer an answerable question
