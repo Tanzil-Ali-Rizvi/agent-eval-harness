@@ -44,11 +44,11 @@ jobs:
         if: ${{ !inputs.ping }}
         run: python scripts/bench.py ${{ inputs.jobs }}
       - name: Commit results
-        if: ${{ !inputs.ping }}
+        if: ${{ always() && !inputs.ping }}
         run: |
           git config user.name "Tanzil Ali Rizvi"
           git config user.email "tanzilali.rizvi@gmail.com"
-          git add runs results .agentcheck-cache || true
+          for p in runs results .agentcheck-cache; do [ -e "$p" ] && git add "$p"; done
           git diff --cached --quiet && exit 0
           git commit -m "Benchmark results ($(date -u +%Y-%m-%d))"
           git pull --rebase -X ours origin main

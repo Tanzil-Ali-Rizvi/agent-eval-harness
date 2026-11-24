@@ -20,7 +20,7 @@ variants:
   offline:                       # the copilot's built-in extractive answerer: no LLM, used by CI
     answer_model: offline
 trials: 5
-concurrency: 2
+concurrency: 1                   # Groq allows 8K tokens a minute per model
 tasks_from: agentcheck.adapters.kcopilot:load_tasks
 graders:
   - {name: cites_source, type: code, fn: "agentcheck.adapters.kcopilot:grade_cites_source"}

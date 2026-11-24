@@ -119,3 +119,13 @@ async def test_riya_provider_failure_is_infra_not_a_failed_call():
 def test_riya_facts_cover_fees_and_doctors():
     f = riya.facts_text()
     assert "Rs 700" in f and "Dr. Anjali Mehta" in f and "Dwarka" in f
+
+
+async def test_riya_token_cap_counts_as_a_failed_call():
+    suite = Suite.load(ROOT / "suites" / "riya.yaml")
+    t = {x.id: x for x in suite.load_tasks()}["faq-en-fees"]
+    ad = riya.RiyaAdapter({**suite.config_for(None), "token_cap": 5}, None)
+    chatty = ScriptedModel(["The dentist's fee is 700 rupees. Anything else?"])
+    tr = await ad.run(t, 0, agent_model=chatty, caller_model=ScriptedModel(["And how can I pay?"]))
+    assert not tr.infra_error and not riya.grade_outcome(t, tr).passed
+    assert "token cap" in tr.state["why"]

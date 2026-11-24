@@ -10,6 +10,7 @@ Config:
   agent_model:  model alias for Riya
   caller_model: model alias for the simulated caller
   prompt_cut:   list of rule prefixes removed from Riya's system prompt (a planted prompt regression)
+  token_cap:    tokens Riya may spend on one call; a runaway call is stopped there and counts as a failure
 """
 
 from __future__ import annotations
@@ -92,12 +93,16 @@ class RiyaAdapter:
         from receptionist import evaluate
 
         agent = Metered(agent_model) if agent_model else self._model("agent_model")
+        agent.token_cap = self.cfg.get("token_cap")
         caller = Metered(caller_model) if caller_model else self._model("caller_model")
         sc = {"id": task.id, **task.input, "expect": task.expect}
         row = await evaluate.run_one(sc, _RiyaLLM(agent), _RiyaLLM(caller))
         budget = agent.budget_exhausted or caller.budget_exhausted
         infra = row["infra_error"]
-        if infra and not (agent.errors or caller.errors) and "simulator" not in infra:
+        if agent.capped:
+            infra = ""  # the agent's own runaway, not the provider's fault: a failed call
+            row["success"], row["why"] = False, f"stopped at the token cap ({agent.tokens:,} tokens)"
+        elif infra and not (agent.errors or caller.errors) and "simulator" not in infra:
             infra = ""  # Riya handed off for a reason of its own, not a provider failure
         messages = [
             {"role": "caller" if t["role"] == "caller" else "riya", "content": t["text"]} for t in row["transcript"]

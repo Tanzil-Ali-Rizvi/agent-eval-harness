@@ -6,6 +6,7 @@ description: >
 adapter: agentcheck.adapters.riya:RiyaAdapter
 adapter_config:
   agent_model: gpt-oss-120b      # what Riya runs in production
+  token_cap: 60000                # a normal call uses ~10K; one runaway call must not eat the day's allowance
   caller_model: qwen3.8-27b      # the simulated caller: a different model family, with its own daily allowance
 variants:
   cheaper_model:                 # "can we save money with the smaller model?"

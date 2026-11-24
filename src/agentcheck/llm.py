@@ -154,8 +154,10 @@ def _ms(t0: float) -> float:
 class Metered:
     """Wraps a model and adds up what one trial spent."""
 
-    def __init__(self, model: ChatModel):
+    def __init__(self, model: ChatModel, token_cap: int | None = None):
         self.model, self.alias = model, model.alias
+        self.token_cap = token_cap  # a trial that spends more than this is stopped and counted as a failure
+        self.capped = False
         self.cost_usd = 0.0
         self.tokens = 0
         self.calls = 0
@@ -164,6 +166,9 @@ class Metered:
         self.targets: set[str] = set()
 
     async def chat(self, messages, tools=None, temperature=0.0, json_mode=False, max_tokens=None) -> Reply:
+        if self.token_cap and self.tokens >= self.token_cap:
+            self.capped = True
+            return Reply(False, error=f"trial token cap of {self.token_cap:,} reached")
         r = await self.model.chat(messages, tools, temperature, json_mode, max_tokens)
         self.calls += 1
         self.cost_usd += r.cost_usd
