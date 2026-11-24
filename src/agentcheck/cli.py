@@ -116,14 +116,18 @@ def cmd_calibrate(a: argparse.Namespace) -> int:
 
 
 def cmd_models(a: argparse.Namespace) -> int:
-    m = _models()
-    for alias, target in sorted(m.aliases.items()):
-        status = "ready" if alias in m.available else "no API key"
-        line = f"{alias:24s} {target:55s} {status}"
-        if a.ping and alias in m.available:
-            r = asyncio.run(m.get(alias).chat([{"role": "user", "content": "Reply with the word OK."}], max_tokens=200))
-            line += f"  ping: {'ok' if r.ok else r.error[:120]}"
-        print(line)
+    async def go() -> None:
+        m = _models()
+        for alias, target in sorted(m.aliases.items()):
+            status = "ready" if alias in m.available else "no API key"
+            line = f"{alias:24s} {target:55s} {status}"
+            if a.ping and alias in m.available:
+                msgs = [{"role": "user", "content": "Reply with the word OK."}]
+                r = await m.get(alias).chat(msgs, max_tokens=300)
+                line += f"  ping: {'ok ' + repr(r.content[:20]) if r.ok else r.error[:160]}"
+            print(line, flush=True)
+
+    asyncio.run(go())  # one event loop: the gateway's HTTP client is bound to it
     return 0
 
 
