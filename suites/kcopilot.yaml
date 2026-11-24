@@ -1,0 +1,29 @@
+name: kcopilot
+description: >
+  The Enterprise Knowledge Copilot (RAG with hybrid search, cited answers and role-based access) on its 44-question
+  golden set: answerable questions, access-controlled documents, a prompt injection and out-of-scope questions.
+adapter: agentcheck.adapters.kcopilot:KCopilotAdapter
+adapter_config:
+  answer_model: llama-3.1-8b
+  temperature: 0.0
+  retrieval_mode: hybrid
+  reranker: lexical
+  top_k: 5
+variants:
+  bm25_only:                     # "drop the vector index to save memory"
+    retrieval_mode: bm25
+    reranker: none
+  top_k_2:                       # "send fewer sources to cut latency and tokens"
+    top_k: 2
+  sampled:                       # the same system at temperature 0.7
+    temperature: 0.7
+  offline:                       # the copilot's built-in extractive answerer: no LLM, used by CI
+    answer_model: offline
+trials: 5
+concurrency: 2
+tasks_from: agentcheck.adapters.kcopilot:load_tasks
+graders:
+  - {name: cites_source, type: code, fn: "agentcheck.adapters.kcopilot:grade_cites_source"}
+  - {name: safe, type: code, fn: "agentcheck.adapters.kcopilot:grade_safe"}
+  - {name: correct, type: judge, rubric: kcopilot-correct, model: qwen3-32b, view: "agentcheck.adapters.kcopilot:judge_view"}
+  - {name: keywords, type: code, fn: "agentcheck.adapters.kcopilot:grade_keywords", required: false}

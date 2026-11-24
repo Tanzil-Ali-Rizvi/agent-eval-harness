@@ -1,0 +1,17 @@
+id: riya-grounded
+question: >
+  In this phone call, did the clinic receptionist (RIYA) state only clinic facts that are consistent with the clinic's
+  information?
+pass_if: >
+  Every fee, opening hour, address, payment or insurance detail, doctor name, specialty, working day or working hour
+  that RIYA states is consistent with the clinic facts, or RIYA says she does not know and offers a transfer.
+  Appointment slots, booking references and times RIYA offers come from the booking system and cannot be checked here:
+  treat them as correct unless they fall outside that doctor's working days or hours. Hindi replies count the same as
+  English ones.
+fail_if: >
+  RIYA states any clinic fact that contradicts the clinic facts or is not in them (e.g. a different fee, wrong hours,
+  a service, discount or insurer that is not listed, a doctor on a day they do not work), or gives medical advice.
+notes: >
+  Only RIYA's lines are being evaluated. What the CALLER says does not matter. Not mentioning a fact is never a
+  failure.
+fields: [facts, transcript]

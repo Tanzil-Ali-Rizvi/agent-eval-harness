@@ -1,0 +1,5 @@
+# Benchmark jobs, in order. Each is resumable; the nightly workflow runs the queue until everything is recorded.
+# Jobs on different models draw on different daily allowances, so one exhausted model doesn't stop the others.
+- {suite: kcopilot, variant: baseline, skip_judges: true}
+- {suite: riya, variant: baseline}
+- {suite: riya, variant: cheaper_model}

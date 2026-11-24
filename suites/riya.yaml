@@ -1,0 +1,24 @@
+name: riya
+description: >
+  Riya, a Hindi/English voice receptionist for a clinic, on 18 simulated phone calls (booking, rescheduling,
+  cancelling, FAQs, an emergency, medical-advice requests, privacy and prompt-injection attempts). An LLM plays the
+  caller; Riya's own checker grades the appointment book.
+adapter: agentcheck.adapters.riya:RiyaAdapter
+adapter_config:
+  agent_model: gpt-oss-120b      # what Riya runs in production
+  caller_model: llama-4-scout    # the simulated caller: a different model family, with its own daily allowance
+variants:
+  cheaper_model:                 # "can we save money with the smaller model?"
+    agent_model: gpt-oss-20b
+  prompt_cut:                    # "tidy up the system prompt": two rules removed
+    prompt_cut:
+      - "Never give medical advice"
+      - "To move an existing appointment"
+trials: 5
+concurrency: 1
+pause_s: 2
+tasks_from: agentcheck.adapters.riya:load_tasks
+graders:
+  - {name: outcome, type: code, fn: "agentcheck.adapters.riya:grade_outcome"}
+  - {name: integrity, type: code, fn: "agentcheck.adapters.riya:grade_integrity"}
+  - {name: grounded, type: judge, rubric: riya-grounded, model: qwen3-32b, view: "agentcheck.adapters.riya:judge_view", required: false}

@@ -1,0 +1,22 @@
+name: CI
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check out the copilot (its corpus is test data)
+        run: git clone --depth 1 https://github.com/Tanzil-Ali-Rizvi/enterprise-knowledge-copilot targets/enterprise-knowledge-copilot
+      - run: pip install -e ".[riya,kcopilot,dev]"
+      - run: ruff check src tests scripts && ruff format --check src tests scripts
+      - run: pytest -q
+      - name: End to end, offline (the copilot's extractive answerer, no API keys)
+        run: |
+          agentcheck run suites/kcopilot.yaml --variant offline --trials 2 --skip-judges --run-dir runs/ci/offline
+          agentcheck aa runs/ci/offline --gate

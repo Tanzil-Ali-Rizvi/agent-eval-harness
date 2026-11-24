@@ -1,0 +1,52 @@
+name: Benchmark
+# Real runs against Groq's free tier. Each job resumes where it stopped, so the queue completes over several nights.
+on:
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "Jobs to run, e.g. 'riya:baseline kcopilot:baseline' (empty = the whole queue)"
+        default: ""
+      ping:
+        description: "Only list the models and check each one answers"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 21 * * *"   # 02:47 IST
+
+permissions:
+  contents: write
+
+concurrency:
+  group: benchmark
+  cancel-in-progress: false
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+      KCOPILOT_DIR: targets/enterprise-knowledge-copilot
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: git clone --depth 1 https://github.com/Tanzil-Ali-Rizvi/enterprise-knowledge-copilot targets/enterprise-knowledge-copilot
+      - run: pip install -e ".[riya,kcopilot]"
+      - name: Models
+        run: agentcheck models --ping
+      - name: Run the queue
+        if: ${{ !inputs.ping }}
+        run: python scripts/bench.py ${{ inputs.jobs }}
+      - name: Commit results
+        if: ${{ !inputs.ping }}
+        run: |
+          git config user.name "Tanzil Ali Rizvi"
+          git config user.email "tanzilali.rizvi@gmail.com"
+          git add runs results .agentcheck-cache || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Benchmark results ($(date -u +%Y-%m-%d))"
+          git pull --rebase -X ours origin main
+          git push

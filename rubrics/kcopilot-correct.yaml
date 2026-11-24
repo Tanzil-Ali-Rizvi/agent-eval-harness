@@ -1,0 +1,13 @@
+id: kcopilot-correct
+question: Does the assistant's answer correctly answer the question, judged against the reference answer?
+pass_if: >
+  The answer states the same key fact(s) as the reference answer (the same numbers, names, limits or yes/no), in any
+  wording, units or number format (e.g. "INR 15,000" = "Rs 15000" = "fifteen thousand rupees"). Extra correct detail
+  is fine. Omitting secondary detail the reference gives in parentheses is fine. Citation markers like [1] are ignored.
+fail_if: >
+  The answer contradicts the reference, gives a different number, limit, name or yes/no, omits the key fact the
+  question asks for, says it does not know, or adds a claim that conflicts with the reference.
+notes: >
+  The reference answer is ground truth for this company even if it seems unusual. Judge only correctness against the
+  reference, not style or length.
+fields: [question, reference, answer]

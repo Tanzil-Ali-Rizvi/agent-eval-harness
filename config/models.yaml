@@ -1,0 +1,40 @@
+# Model aliases used by suites and judges. Each alias is exactly one provider/model (no fallback), so every result is
+# attributable. Prices are list prices per 1M tokens, used for cost reporting only (the runs use free tiers).
+# A provider whose API key is not set is skipped; aliases on it fail with a clear message.
+
+providers:
+  groq:
+    type: openai
+    base_url: https://api.groq.com/openai/v1
+    api_key_env: GROQ_API_KEY
+    timeout_s: 90
+    models:
+      openai/gpt-oss-120b: {input_per_1m: 0.15, output_per_1m: 0.60}
+      openai/gpt-oss-20b: {input_per_1m: 0.075, output_per_1m: 0.30}
+      llama-3.3-70b-versatile: {input_per_1m: 0.59, output_per_1m: 0.79}
+      llama-3.1-8b-instant: {input_per_1m: 0.05, output_per_1m: 0.08}
+      qwen/qwen3-32b: {input_per_1m: 0.29, output_per_1m: 0.59}
+      meta-llama/llama-4-scout-17b-16e-instruct: {input_per_1m: 0.11, output_per_1m: 0.34}
+      moonshotai/kimi-k2-instruct-0905: {input_per_1m: 1.00, output_per_1m: 3.00}
+  cerebras:  # optional: a higher free daily allowance for the same open models
+    type: openai
+    base_url: https://api.cerebras.ai/v1
+    api_key_env: CEREBRAS_API_KEY
+    timeout_s: 90
+    models:
+      gpt-oss-120b: {input_per_1m: 0.35, output_per_1m: 0.75}
+      qwen-3-32b: {input_per_1m: 0.40, output_per_1m: 0.80}
+
+models:
+  gpt-oss-120b: groq/openai/gpt-oss-120b
+  gpt-oss-20b: groq/openai/gpt-oss-20b
+  llama-3.3-70b: groq/llama-3.3-70b-versatile
+  llama-3.1-8b: groq/llama-3.1-8b-instant
+  qwen3-32b: groq/qwen/qwen3-32b
+  llama-4-scout: groq/meta-llama/llama-4-scout-17b-16e-instruct
+  kimi-k2: groq/moonshotai/kimi-k2-instruct-0905
+  cerebras-gpt-oss-120b: cerebras/gpt-oss-120b
+  cerebras-qwen3-32b: cerebras/qwen-3-32b
+
+# Per-minute limits are waited out (Retry-After up to 40 s); a daily limit stops the run so it can resume tomorrow.
+retry: {attempts_per_target: 4, backoff_s: 2.0, max_retry_after_s: 40}
