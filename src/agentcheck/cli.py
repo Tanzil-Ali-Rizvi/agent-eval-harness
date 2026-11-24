@@ -5,7 +5,7 @@ agentcheck run suites/riya.yaml --variant weak_model
 agentcheck report runs/riya/baseline
 agentcheck compare runs/riya/baseline runs/riya/weak_model --gate     # exit 1 on a regression
 agentcheck aa runs/riya/baseline                           # A/A check: even vs odd trials of one run
-agentcheck calibrate calibration/kcopilot-correct.jsonl --judges qwen3-32b,llama-3.3-70b
+agentcheck calibrate calibration/kcopilot-correct.jsonl --judges qwen3.8-27b,gpt-oss-120b
 agentcheck regrade suites/kcopilot.yaml runs/kcopilot/baseline
 agentcheck models --ping
 """

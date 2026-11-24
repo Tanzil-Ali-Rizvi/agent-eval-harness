@@ -2,12 +2,12 @@
 
     name: riya
     adapter: agentcheck.adapters.riya:RiyaAdapter
-    adapter_config: {agent_model: gpt-oss-120b, caller_model: gpt-oss-20b}
+    adapter_config: {agent_model: gpt-oss-120b, caller_model: qwen3.8-27b}
     trials: 4
     tasks_from: agentcheck.adapters.riya:load_tasks     # or an inline `tasks:` list
     graders:
       - {name: outcome, type: code, fn: agentcheck.adapters.riya:grade_outcome}
-      - {name: grounded, type: judge, rubric: riya-grounded, model: qwen3-32b, view: agentcheck.adapters.riya:judge_view, required: false}
+      - {name: grounded, type: judge, rubric: riya-grounded, model: qwen3.8-27b, view: agentcheck.adapters.riya:judge_view, required: false}
 
 Variants override adapter_config, so one file describes the baseline and the changes compared against it.
 """

@@ -6,7 +6,7 @@ description: >
 adapter: agentcheck.adapters.riya:RiyaAdapter
 adapter_config:
   agent_model: gpt-oss-120b      # what Riya runs in production
-  caller_model: llama-4-scout    # the simulated caller: a different model family, with its own daily allowance
+  caller_model: qwen3.8-27b      # the simulated caller: a different model family, with its own daily allowance
 variants:
   cheaper_model:                 # "can we save money with the smaller model?"
     agent_model: gpt-oss-20b
@@ -21,4 +21,4 @@ tasks_from: agentcheck.adapters.riya:load_tasks
 graders:
   - {name: outcome, type: code, fn: "agentcheck.adapters.riya:grade_outcome"}
   - {name: integrity, type: code, fn: "agentcheck.adapters.riya:grade_integrity"}
-  - {name: grounded, type: judge, rubric: riya-grounded, model: qwen3-32b, view: "agentcheck.adapters.riya:judge_view", required: false}
+  - {name: grounded, type: judge, rubric: riya-grounded, model: qwen3.8-27b, view: "agentcheck.adapters.riya:judge_view", required: false}

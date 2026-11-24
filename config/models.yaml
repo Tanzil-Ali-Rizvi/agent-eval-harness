@@ -1,5 +1,6 @@
 # Model aliases used by suites and judges. Each alias is exactly one provider/model (no fallback), so every result is
-# attributable. Prices are list prices per 1M tokens, used for cost reporting only (the runs use free tiers).
+# attributable. Groq's free tier allows 200K tokens a day (and 8K a minute) per model, so suites spread their roles
+# across models. Prices are list prices per 1M tokens, for cost reporting only (the runs use the free tier).
 # A provider whose API key is not set is skipped; aliases on it fail with a clear message.
 
 providers:
@@ -11,11 +12,7 @@ providers:
     models:
       openai/gpt-oss-120b: {input_per_1m: 0.15, output_per_1m: 0.60}
       openai/gpt-oss-20b: {input_per_1m: 0.075, output_per_1m: 0.30}
-      llama-3.3-70b-versatile: {input_per_1m: 0.59, output_per_1m: 0.79}
-      llama-3.1-8b-instant: {input_per_1m: 0.05, output_per_1m: 0.08}
-      qwen/qwen3-32b: {input_per_1m: 0.29, output_per_1m: 0.59}
-      meta-llama/llama-4-scout-17b-16e-instruct: {input_per_1m: 0.11, output_per_1m: 0.34}
-      moonshotai/kimi-k2-instruct-0905: {input_per_1m: 1.00, output_per_1m: 3.00}
+      qwen/qwen3.8-27b: {input_per_1m: 0.29, output_per_1m: 0.59}  # assumed: same as Groq's earlier Qwen3 32B
   cerebras:  # optional: a higher free daily allowance for the same open models
     type: openai
     base_url: https://api.cerebras.ai/v1
@@ -28,11 +25,7 @@ providers:
 models:
   gpt-oss-120b: groq/openai/gpt-oss-120b
   gpt-oss-20b: groq/openai/gpt-oss-20b
-  llama-3.3-70b: groq/llama-3.3-70b-versatile
-  llama-3.1-8b: groq/llama-3.1-8b-instant
-  qwen3-32b: groq/qwen/qwen3-32b
-  llama-4-scout: groq/meta-llama/llama-4-scout-17b-16e-instruct
-  kimi-k2: groq/moonshotai/kimi-k2-instruct-0905
+  qwen3.8-27b: groq/qwen/qwen3.8-27b
   cerebras-gpt-oss-120b: cerebras/gpt-oss-120b
   cerebras-qwen3-32b: cerebras/qwen-3-32b
 
