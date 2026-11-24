@@ -83,8 +83,9 @@ def kc_perturb(answer: str, reference: str, rng: random.Random) -> list[tuple[st
         )
     first = answer.strip().split()[0].strip(",.").lower() if answer.strip() else ""
     if first in ("yes", "no"):
-        flipped = ("No" if first == "yes" else "Yes") + answer.strip()[len(first) :]
-        out.append(("flipped yes/no", flipped, "fail"))
+        rest, n_neg = re.subn(r"\b(never|not) ", "", answer.strip()[len(first):], count=1)
+        if n_neg:  # "No, alcohol is never reimbursable" -> "Yes, alcohol is reimbursable"
+            out.append(("flipped yes/no", ("No" if first == "yes" else "Yes") + rest, "fail"))
     out.append(("refusal", ABSTAIN, "fail"))
     return out
 
