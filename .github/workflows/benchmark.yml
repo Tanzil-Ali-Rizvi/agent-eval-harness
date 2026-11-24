@@ -36,7 +36,10 @@ jobs:
       - run: git clone --depth 1 https://github.com/Tanzil-Ali-Rizvi/enterprise-knowledge-copilot targets/enterprise-knowledge-copilot
       - run: pip install -e ".[riya,kcopilot]"
       - name: Models
-        run: agentcheck models --ping
+        run: |
+          curl -s -H "Authorization: Bearer $GROQ_API_KEY" https://api.groq.com/openai/v1/models \
+            | python -c 'import json,sys; [print("groq offers:", m["id"], m.get("context_window")) for m in sorted(json.load(sys.stdin)["data"], key=lambda m: m["id"])]'
+          agentcheck models --ping
       - name: Run the queue
         if: ${{ !inputs.ping }}
         run: python scripts/bench.py ${{ inputs.jobs }}
