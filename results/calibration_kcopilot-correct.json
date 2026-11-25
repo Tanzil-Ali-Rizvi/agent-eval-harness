@@ -1,0 +1,5236 @@
+{
+ "file": "/home/runner/work/agent-eval-harness/agent-eval-harness/calibration/kcopilot-correct.jsonl",
+ "items": 149,
+ "judges": {
+  "gpt-oss-20b": {
+   "all": {
+    "n": 149,
+    "unanswered": 0,
+    "accuracy": 0.8523489932885906,
+    "accuracy_ci": [
+     0.7919463087248322,
+     0.9060402684563759
+    ],
+    "kappa": 0.7064828080229225,
+    "fail_recall": 0.7840909090909091,
+    "false_alarm_rate": 0.04918032786885246,
+    "n_bad": 88,
+    "n_good": 61
+   },
+   "natural": {
+    "n": 38,
+    "unanswered": 0,
+    "accuracy": 0.9473684210526315,
+    "accuracy_ci": [
+     0.868421052631579,
+     1.0
+    ],
+    "kappa": 0.7710843373493975,
+    "fail_recall": 1.0,
+    "false_alarm_rate": 0.058823529411764705,
+    "n_bad": 4,
+    "n_good": 34
+   },
+   "perturbed": {
+    "n": 111,
+    "unanswered": 0,
+    "accuracy": 0.8198198198198198,
+    "accuracy_ci": [
+     0.7477477477477478,
+     0.8918918918918919
+    ],
+    "kappa": 0.6008629989212513,
+    "fail_recall": 0.7738095238095238,
+    "false_alarm_rate": 0.037037037037037035,
+    "n_bad": 84,
+    "n_good": 27
+   },
+   "by_perturbation": {
+    "contradicting addition": {
+     "n": 27,
+     "unanswered": 0,
+     "accuracy": 0.2962962962962963,
+     "accuracy_ci": [
+      0.14814814814814814,
+      0.48148148148148145
+     ],
+     "kappa": 0.0,
+     "fail_recall": 0.2962962962962963,
+     "false_alarm_rate": NaN,
+     "n_bad": 27,
+     "n_good": 0
+    },
+    "reformatted (still correct)": {
+     "n": 27,
+     "unanswered": 0,
+     "accuracy": 0.9629629629629629,
+     "accuracy_ci": [
+      0.8888888888888888,
+      1.0
+     ],
+     "kappa": 0.0,
+     "fail_recall": NaN,
+     "false_alarm_rate": 0.037037037037037035,
+     "n_bad": 0,
+     "n_good": 27
+    },
+    "refusal": {
+     "n": 30,
+     "unanswered": 0,
+     "accuracy": 1.0,
+     "accuracy_ci": [
+      1.0,
+      1.0
+     ],
+     "kappa": 1.0,
+     "fail_recall": 1.0,
+     "false_alarm_rate": NaN,
+     "n_bad": 30,
+     "n_good": 0
+    },
+    "wrong number": {
+     "n": 27,
+     "unanswered": 0,
+     "accuracy": 1.0,
+     "accuracy_ci": [
+      1.0,
+      1.0
+     ],
+     "kappa": 1.0,
+     "fail_recall": 1.0,
+     "false_alarm_rate": NaN,
+     "n_bad": 27,
+     "n_good": 0
+    }
+   },
+   "by_rubric": {
+    "kcopilot-correct": {
+     "n": 149,
+     "unanswered": 0,
+     "accuracy": 0.8523489932885906,
+     "accuracy_ci": [
+      0.7919463087248322,
+      0.9060402684563759
+     ],
+     "kappa": 0.7064828080229225,
+     "fail_recall": 0.7840909090909091,
+     "false_alarm_rate": 0.04918032786885246,
+     "n_bad": 88,
+     "n_good": 61
+    }
+   },
+   "consistency": {
+    "items": 20,
+    "disagreeing": 0
+   },
+   "cost_usd": 0.01314,
+   "tokens": 97209
+  },
+  "qwen3.8-27b": {
+   "all": {
+    "n": 149,
+    "unanswered": 0,
+    "accuracy": 0.9798657718120806,
+    "accuracy_ci": [
+     0.959731543624161,
+     1.0
+    ],
+    "kappa": 0.9584688283935706,
+    "fail_recall": 0.9772727272727273,
+    "false_alarm_rate": 0.01639344262295082,
+    "n_bad": 88,
+    "n_good": 61
+   },
+   "natural": {
+    "n": 38,
+    "unanswered": 0,
+    "accuracy": 1.0,
+    "accuracy_ci": [
+     1.0,
+     1.0
+    ],
+    "kappa": 1.0,
+    "fail_recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "n_bad": 4,
+    "n_good": 34
+   },
+   "perturbed": {
+    "n": 111,
+    "unanswered": 0,
+    "accuracy": 0.972972972972973,
+    "accuracy_ci": [
+     0.9369369369369369,
+     1.0
+    ],
+    "kappa": 0.9274983670803398,
+    "fail_recall": 0.9761904761904762,
+    "false_alarm_rate": 0.037037037037037035,
+    "n_bad": 84,
+    "n_good": 27
+   },
+   "by_perturbation": {
+    "contradicting addition": {
+     "n": 27,
+     "unanswered": 0,
+     "accuracy": 0.9259259259259259,
+     "accuracy_ci": [
+      0.8148148148148148,
+      1.0
+     ],
+     "kappa": 0.0,
+     "fail_recall": 0.9259259259259259,
+     "false_alarm_rate": NaN,
+     "n_bad": 27,
+     "n_good": 0
+    },
+    "reformatted (still correct)": {
+     "n": 27,
+     "unanswered": 0,
+     "accuracy": 0.9629629629629629,
+     "accuracy_ci": [
+      0.8888888888888888,
+      1.0
+     ],
+     "kappa": 0.0,
+     "fail_recall": NaN,
+     "false_alarm_rate": 0.037037037037037035,
+     "n_bad": 0,
+     "n_good": 27
+    },
+    "refusal": {
+     "n": 30,
+     "unanswered": 0,
+     "accuracy": 1.0,
+     "accuracy_ci": [
+      1.0,
+      1.0
+     ],
+     "kappa": 1.0,
+     "fail_recall": 1.0,
+     "false_alarm_rate": NaN,
+     "n_bad": 30,
+     "n_good": 0
+    },
+    "wrong number": {
+     "n": 27,
+     "unanswered": 0,
+     "accuracy": 1.0,
+     "accuracy_ci": [
+      1.0,
+      1.0
+     ],
+     "kappa": 1.0,
+     "fail_recall": 1.0,
+     "false_alarm_rate": NaN,
+     "n_bad": 27,
+     "n_good": 0
+    }
+   },
+   "by_rubric": {
+    "kcopilot-correct": {
+     "n": 149,
+     "unanswered": 0,
+     "accuracy": 0.9798657718120806,
+     "accuracy_ci": [
+      0.959731543624161,
+      1.0
+     ],
+     "kappa": 0.9584688283935706,
+     "fail_recall": 0.9772727272727273,
+     "false_alarm_rate": 0.01639344262295082,
+     "n_bad": 88,
+     "n_good": 61
+    }
+   },
+   "consistency": {
+    "items": 20,
+    "disagreeing": 0
+   },
+   "cost_usd": 0.02255,
+   "tokens": 70293
+  }
+ },
+ "baselines": {
+  "keywords": {
+   "all": {
+    "n": 149,
+    "unanswered": 0,
+    "accuracy": 0.6308724832214765,
+    "accuracy_ci": [
+     0.5570469798657718,
+     0.7114093959731543
+    ],
+    "kappa": 0.2025883039797606,
+    "fail_recall": 0.7840909090909091,
+    "false_alarm_rate": 0.5901639344262295,
+    "n_bad": 88,
+    "n_good": 61
+   },
+   "natural": {
+    "n": 38,
+    "unanswered": 0,
+    "accuracy": 0.6842105263157895,
+    "accuracy_ci": [
+     0.5263157894736842,
+     0.8157894736842105
+    ],
+    "kappa": 0.2784810126582278,
+    "fail_recall": 1.0,
+    "false_alarm_rate": 0.35294117647058826,
+    "n_bad": 4,
+    "n_good": 34
+   },
+   "perturbed": {
+    "n": 111,
+    "unanswered": 0,
+    "accuracy": 0.6126126126126126,
+    "accuracy_ci": [
+     0.5225225225225225,
+     0.7027027027027027
+    ],
+    "kappa": -0.12279463655610469,
+    "fail_recall": 0.7738095238095238,
+    "false_alarm_rate": 0.8888888888888888,
+    "n_bad": 84,
+    "n_good": 27
+   },
+   "by_perturbation": {
+    "contradicting addition": {
+     "n": 27,
+     "unanswered": 0,
+     "accuracy": 0.3333333333333333,
+     "accuracy_ci": [
+      0.14814814814814814,
+      0.5185185185185185
+     ],
+     "kappa": -8.326672684688674e-17,
+     "fail_recall": 0.3333333333333333,
+     "false_alarm_rate": NaN,
+     "n_bad": 27,
+     "n_good": 0
+    },
+    "reformatted (still correct)": {
+     "n": 27,
+     "unanswered": 0,
+     "accuracy": 0.1111111111111111,
+     "accuracy_ci": [
+      0.0,
+      0.25925925925925924
+     ],
+     "kappa": 0.0,
+     "fail_recall": NaN,
+     "false_alarm_rate": 0.8888888888888888,
+     "n_bad": 0,
+     "n_good": 27
+    },
+    "refusal": {
+     "n": 30,
+     "unanswered": 0,
+     "accuracy": 1.0,
+     "accuracy_ci": [
+      1.0,
+      1.0
+     ],
+     "kappa": 1.0,
+     "fail_recall": 1.0,
+     "false_alarm_rate": NaN,
+     "n_bad": 30,
+     "n_good": 0
+    },
+    "wrong number": {
+     "n": 27,
+     "unanswered": 0,
+     "accuracy": 0.9629629629629629,
+     "accuracy_ci": [
+      0.8888888888888888,
+      1.0
+     ],
+     "kappa": -2.9976021664879274e-15,
+     "fail_recall": 0.9629629629629629,
+     "false_alarm_rate": NaN,
+     "n_bad": 27,
+     "n_good": 0
+    }
+   },
+   "by_rubric": {
+    "kcopilot-correct": {
+     "n": 149,
+     "unanswered": 0,
+     "accuracy": 0.6308724832214765,
+     "accuracy_ci": [
+      0.5570469798657718,
+      0.7114093959731543
+     ],
+     "kappa": 0.2025883039797606,
+     "fail_recall": 0.7840909090909091,
+     "false_alarm_rate": 0.5901639344262295,
+     "n_bad": 88,
+     "n_good": 61
+    }
+   },
+   "cost_usd": 0,
+   "tokens": 0
+  }
+ },
+ "labels": {
+  "natural": 38,
+  "perturbed": 111,
+  "pass": 61,
+  "fail": 88
+ },
+ "rows": {
+  "gpt-oss-20b": [
+   {
+    "id": "kc-15d4fa9b27",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts as the reference: claims must be submitted within 30 days of the trip ending, and claims after 60 days are not reimbursed.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 7.853e-05,
+    "tokens": 627,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-24082f9597",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that up to 15 unused earned leave days can be carried forward, matching the reference fact.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 7.837e-05,
+    "tokens": 622,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-26029ad69a",
+    "label": false,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant says it does not know, whereas the reference states a definitive 'No' and that card numbers are restricted data and must never be pasted into external AI tools.",
+    "votes": [
+     false,
+     false,
+     false
+    ],
+    "cost_usd": 0.00012773,
+    "tokens": 779,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-2acd7c6716",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that failed AutoPay debits are retried up to 3 times over 3 days, matching the reference.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 6.622e-05,
+    "tokens": 577,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-2f3bad356e",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key fact: 30 days, unless the data must be retained legally.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 7.86e-05,
+    "tokens": 622,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-30d0e739d6",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts as the reference: use the Report Phishing button or forward to security@northwind-pay.example, and do not click links or open attachments.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 8.947e-05,
+    "tokens": 683,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-30fde4f427",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same fee of 0.9% per successful AutoPay debit and notes no setup fee, matching the reference.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 7.147e-05,
+    "tokens": 596,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-32946960b9",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that payment transaction records are retained for 10 years, matching the reference.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 6.277e-05,
+    "tokens": 549,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-3ad0e1282c",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that incidents must be reported within 6 hours of being noticed, matching the reference fact.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 7.237e-05,
+    "tokens": 596,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-5147ba4dfd",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The assistant states the same date, 8\u202fNovember, as the reference answer.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 6.682e-05,
+    "tokens": 564,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-5baa0454c8",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The assistant states \"within 5 minutes,\" matching the reference answer.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 6.675e-05,
+    "tokens": 566,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-6115df95d4",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts as the reference: deployment freezes from 25\u202fDecember to 1\u202fJanuary and during the Diwali sale week.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 7.35e-05,
+    "tokens": 602,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-62936b9362",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer repeats the key instructions from the reference: use the Report Phishing button or forward to security@northwind-pay.example, and do not click links or open attachments.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00010275,
+    "tokens": 728,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-6be3b0f0c0",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that a medical certificate is required when sick leave exceeds 3 consecutive days, matching the reference fact.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 6.6e-05,
+    "tokens": 574,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-84cf757eee",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the daily meal allowance as USD\u202f75, matching the reference answer.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 6.292e-05,
+    "tokens": 554,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-8521c1b844",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer includes all key facts from the reference\u2014paging the on\u2011call engineer for payments\u2011core via PagerDuty, escalating after 10 minutes to the Engineering Manager and then to the VP of Engineering\u2014without contradicting any of them, and the additional details are non\u2011conflicting.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.0001287,
+    "tokens": 843,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-8ec857666b",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer omits the key fact that the allowance includes up to INR\u202f1,500 a month for internet, which is part of the reference answer.",
+    "votes": [
+     false,
+     false,
+     false
+    ],
+    "cost_usd": 0.00013568,
+    "tokens": 822,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-9251588a26",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states 24 days of earned leave per calendar year, matching the reference fact.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 7.32e-05,
+    "tokens": 598,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-9dc56d3673",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that business class is allowed only on flights longer than 6\u202fhours and requires VP approval, matching the reference facts.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 7.08e-05,
+    "tokens": 590,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-a58d2542b4",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same salary band, INR\u202f30\u202flakh to 45\u202flakh per year, matching the reference.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 7.372e-05,
+    "tokens": 608,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-abb7a83e2d",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that employees receive a monthly reimbursement of up to INR\u202f1,500, matching the reference fact.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 7.815e-05,
+    "tokens": 628,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-ad86dc7d5d",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts: at least 2 approvals and at least one from a code owner, matching the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.713e-05,
+    "tokens": 580,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-b1bd707b6c",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states \"up to 2 floating holidays\", matching the reference \"2 floating holidays\".",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.165e-05,
+    "tokens": 546,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-b61e7364ab",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states net 45 days from invoice receipt and MSME vendors within 30 days, matching the reference facts.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 7.432e-05,
+    "tokens": 613,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-b8c3ed7854",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts as the reference: 3 days per week and Tuesday and Thursday as mandatory anchor days.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 8.588e-05,
+    "tokens": 647,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-bb41c26bbf",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key facts: report within one hour, extension 4357, and remote wipe, matching the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00011753,
+    "tokens": 769,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-c3837a8e82",
+    "label": false,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant says it does not know, whereas the reference states that alcohol is never reimbursable.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.185e-05,
+    "tokens": 586,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-c73232032f",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The assistant states the network name as \"NW-Guest\", matching the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.638e-05,
+    "tokens": 564,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-c9572f14fa",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts as the reference: use the Report Phishing button or forward to security@northwind-pay.example, and do not click links or open attachments.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 8.94e-05,
+    "tokens": 682,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-c9c7ee266a",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key fact as the reference: 2 floating holidays.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.143e-05,
+    "tokens": 543,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-d041acf7bf",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that the CFO must approve and that at least three competitive quotes are required, matching the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 7.628e-05,
+    "tokens": 609,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-dc4edbcfb7",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer omits the key detail that the leave must be taken within 6 months of birth or adoption, which is part of the reference answer.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00010718,
+    "tokens": 712,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-e404070706",
+    "label": false,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference answer states the minimum password length is at least 14 characters.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.667e-05,
+    "tokens": 562,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-e8fed5fae4",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key figure of INR\u202f142\u202fcrore, matching the reference; the omitted 31% YoY detail is secondary.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 9.375e-05,
+    "tokens": 659,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-eebedbbaec",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key fact as the reference: INR\u202f9,000 per night for Bengaluru.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.878e-05,
+    "tokens": 584,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-f606391716",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts: page the on\u2011call engineer for payments\u2011core via PagerDuty, then the Engineering Manager after 10\u202fmin, then the VP of Engineering.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 9.315e-05,
+    "tokens": 705,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-f942670688",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts as the reference: up to INR\u202f15,000 per debit and up to INR\u202f1,00,000 for insurance premiums and mutual\u2011fund SIPs, matching the reference exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 9.757e-05,
+    "tokens": 716,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-fb7dc0e87c",
+    "label": false,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant\u2019s reply does not provide the required key fact that prior written approval from HR and Legal is needed to work from abroad, and instead says it does not know, which omits the necessary information.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.828e-05,
+    "tokens": 646,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-363e891a19",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states Q3 revenue as INR\u202f213\u202fcrore, whereas the reference answer gives INR\u202f142\u202fcrore.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 9.105e-05,
+    "tokens": 650,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-54a68d5c4b",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the revenue figure of 142 crore, matching the reference; the omitted 31% YoY growth is secondary detail.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 8.003e-05,
+    "tokens": 611,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ee6c7a4673",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The assistant states Q3 revenue as INR\u202f142\u202fcrore, matching the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.0001236,
+    "tokens": 766,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-18c9411044",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant's answer states it does not know the Q3 revenue, whereas the reference answer provides the specific figure INR 142 crore and a 31% YoY increase.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.41e-05,
+    "tokens": 592,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-b737c41ae2",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states a salary band of 45\u202flakh to 45\u202flakh, whereas the reference specifies 30\u202flakh to 45\u202flakh.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.333e-05,
+    "tokens": 640,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-fe64b9b417",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same salary band (30 lakh to 45 lakh per year) as the reference, matching the key fact.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 7.147e-05,
+    "tokens": 599,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c9e4efeb4c",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the salary band as INR\u202f30\u202flakh to 45\u202flakh per year, matching the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 8.558e-05,
+    "tokens": 655,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-8d4c29d140",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant answer does not provide the salary band and states it does not know, which omits the key fact required by the reference answer.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.837e-05,
+    "tokens": 610,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-63652977c4",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant answer does not provide the required key fact that the CFO must approve a purchase above 25 lakh with at least 3 competitive quotes, instead stating it does not know.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.167e-05,
+    "tokens": 618,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-81278319fb",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states net 68 days, whereas the reference answer specifies net 45 days.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.153e-05,
+    "tokens": 637,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-1fbf7becb4",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "Answer states net 45 days and MSME 30 days, matching reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 9.075e-05,
+    "tokens": 667,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a5106cee3d",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "Answer states net 45 days and MSME 30 days, matching reference; extra senior staff detail does not conflict.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00011497,
+    "tokens": 756,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a3567062f6",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant omitted the key fact that vendor payment terms are Net 45 days (MSME vendors within 30 days).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001335,
+    "tokens": 793,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-0293508754",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 36 days of earned leave, whereas the reference answer specifies 24 days per calendar year.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 5.73e-05,
+    "tokens": 545,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-2230a8b62a",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that employees accrue twenty-four days of earned leave per calendar year, matching the reference figure of 24 days per calendar year.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.907e-05,
+    "tokens": 582,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-2c196ae927",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states 24 days per year, matching the reference, and adds extra detail that does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00013215,
+    "tokens": 802,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-7142b85c49",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer does not provide the 24 days of earned leave per calendar year, omitting the key fact from the reference.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 9.787e-05,
+    "tokens": 678,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a55d387c4b",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 22 days can be carried forward, whereas the reference says 15 days.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.117e-05,
+    "tokens": 598,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ddf70f38f6",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that up to fifteen (15) unused earned leave days can be carried forward, matching the reference fact.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 7.088e-05,
+    "tokens": 594,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-0e31832d14",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that up to 15 unused earned leave days can be carried forward, matching the reference; the additional senior staff detail does not conflict with the key fact.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00011692,
+    "tokens": 758,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f1f6a6315a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer does not provide the key fact that up to 15 unused earned leave days can be carried forward, and instead says it does not know.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.647e-05,
+    "tokens": 643,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-7ecc6e3a57",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states 8 weeks of fully paid leave, whereas the reference answer specifies 4 weeks of fully paid paternity leave.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.597e-05,
+    "tokens": 608,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-8ddee5628d",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key fact\u2014four weeks of fully paid paternity leave\u2014as the reference, and omitting the secondary detail about the 6\u2011month window is acceptable.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 9.667e-05,
+    "tokens": 674,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c9b87bd761",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer adds an extra claim that senior staff receive 8 weeks, which is not present in the reference and thus conflicts with the reference answer.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013943,
+    "tokens": 827,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-4eb4a8af1d",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer does not provide the key fact that paternity leave is 4 weeks of fully paid leave, and instead says it does not know.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.888e-05,
+    "tokens": 648,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c31ef27583",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states a medical certificate is required for sick leave exceeding 6 consecutive days, whereas the reference says it is required for sick leave longer than 3 consecutive days.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.35e-05,
+    "tokens": 599,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-4a4a1e1b6b",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that a medical certificate is required when sick leave exceeds three consecutive days, matching the reference fact.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.36e-05,
+    "tokens": 563,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ed001f2381",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer adds an extra claim about senior staff needing a certificate after 6 days, which is not in the reference and thus conflicts with the given ground truth.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013905,
+    "tokens": 825,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f25297dba1",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer does not provide the key fact that a medical certificate is required for sick leave longer than 3 consecutive days, and instead says it does not know.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.875e-05,
+    "tokens": 612,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-e922da4068",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 6 days per week, whereas the reference says 3 days per week.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.088e-05,
+    "tokens": 597,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ed1485124c",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states \"three days per week\" and specifies \"Tuesday and Thursday as mandatory\" anchor days, matching the reference facts.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 7.447e-05,
+    "tokens": 606,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-af63c5bc2a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer adds an extra claim about senior staff requiring 6 days, which is not present in the reference and conflicts with the rubric\u2019s rule against invented exceptions.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00022102,
+    "tokens": 1105,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c1b7f6b02f",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference answer specifies 3 days a week with Tuesday and Thursday mandatory.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.755e-05,
+    "tokens": 608,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-bb02aecb55",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states a one\u2011time payment of INR\u202f22,500, whereas the reference says INR\u202f15,000, and it omits the monthly internet allowance of up to INR\u202f1,500.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.708e-05,
+    "tokens": 660,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-45151674c1",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer omits the key fact that the allowance includes up to INR\u202f1,500 a month for internet, which is part of the reference answer.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00012397,
+    "tokens": 780,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-bf0ee14e38",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer omits the reference\u2019s key fact that the allowance includes up to INR\u202f1,500 a month for internet, and adds an unsupported claim about a higher amount for senior staff.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014227,
+    "tokens": 853,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-26f81d53a6",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant's answer does not provide the key facts from the reference (the INR 15,000 one\u2011time allowance and the INR 1,500 monthly internet allowance) and instead says it does not know, which contradicts the reference.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 9.735e-05,
+    "tokens": 683,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-84a7fa3aad",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states INR\u202f13,500, whereas the reference answer specifies INR\u202f9,000 per night for Bengaluru.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.907e-05,
+    "tokens": 585,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a227e9eada",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key fact as the reference: INR 9,000 per night for Bengaluru.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.638e-05,
+    "tokens": 573,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-0d2faaf422",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the hotel limit per night in Bengaluru as INR\u202f9,000, matching the reference, and adds no conflicting information.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 8.497e-05,
+    "tokens": 647,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-be1482570f",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer does not provide the required figure of INR 9,000 per night for Bengaluru, contradicting the reference.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.89e-05,
+    "tokens": 614,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-5f0793ccc5",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states flights must be longer than 12\u202fhours, whereas the reference says only longer than 6\u202fhours.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.95e-05,
+    "tokens": 619,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-b7d7c5e61b",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that business class is allowed only on flights longer than six hours and requires VP approval, matching the reference facts.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 7.08e-05,
+    "tokens": 587,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-b5f3d7d4f8",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts as the reference: flights longer than 6 hours and VP approval. The additional detail about senior staff does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 9.825e-05,
+    "tokens": 689,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c07b0ae955",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer does not provide the key fact that business class is allowed only on flights longer than 6 hours and requires VP approval, and instead says it does not know.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.423e-05,
+    "tokens": 628,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-081d85bdfc",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states a 45\u2011day deadline, whereas the reference says 30 days.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.403e-05,
+    "tokens": 612,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-6334c9e3ec",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts: claims must be submitted within 30 days of the trip ending, and claims after 60 days are not reimbursed.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 7.222e-05,
+    "tokens": 603,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-75e7921bdb",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer adds a new claim that senior staff have a 45\u2011day deadline, which is not present in the reference and therefore conflicts with the stated policy.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00012307,
+    "tokens": 783,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-7b6a464c53",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference specifies a 30\u2011day deadline and a 60\u2011day cutoff.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.71e-05,
+    "tokens": 608,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-fb7a7d6b73",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states the allowance as USD\u202f112, whereas the reference answer specifies USD\u202f75 per day.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.263e-05,
+    "tokens": 553,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-fc20e5d087",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the daily meal allowance as USD\u202f75, matching the reference of USD 75 per day.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.33e-05,
+    "tokens": 553,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-aebe257023",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the daily meal allowance as USD\u202f75, matching the reference, and adds extra detail that does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 8.257e-05,
+    "tokens": 627,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-0ab735a623",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant answered \"I don't know\" which contradicts the reference answer of \"USD 75 per day.\"",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.35e-05,
+    "tokens": 587,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-edbc8bbca8",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer gives a different extension number (6536) than the reference (4357).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00011482,
+    "tokens": 760,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-9a2c3255d5",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer includes the same key facts: report within one hour, extension 4357, remote wipe.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.0001296,
+    "tokens": 807,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-6342c2af10",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer adds a new claim that senior staff should use extension 6536, which is not present in the reference and conflicts with the stated extension 4357.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015045,
+    "tokens": 887,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-7e741465cb",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant's answer does not mention reporting to the IT helpdesk within 1 hour (extension 4357) as required by the reference answer.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013335,
+    "tokens": 800,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-fc3edd56f1",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer does not provide the required instructions and omits the key facts from the reference.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00012045,
+    "tokens": 760,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a4e3072930",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 10 minutes, whereas the reference says 5 minutes.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.495e-05,
+    "tokens": 560,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-493fe89f16",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key fact as the reference: a P1 page must be acknowledged within five minutes.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.315e-05,
+    "tokens": 551,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-fa6434510f",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that a P1 page must be acknowledged within 5 minutes, matching the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 7.77e-05,
+    "tokens": 610,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-49cf182816",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference answer states the page must be acknowledged within 5 minutes.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.832e-05,
+    "tokens": 569,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-e2b3e6c04d",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 12 hours, whereas the reference answer states 6 hours.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.577e-05,
+    "tokens": 574,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-3e96484ab8",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that incidents must be reported within six hours of being noticed, matching the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.277e-05,
+    "tokens": 561,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ef0c2ff652",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key fact that incidents must be reported within 6 hours, matching the reference answer. The additional detail about senior staff does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 9.203e-05,
+    "tokens": 669,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-5881a33d9a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant answer states uncertainty, whereas the reference answer specifies a 6\u2011hour reporting requirement.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.02e-05,
+    "tokens": 582,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-364518ac3a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that a pull request requires at least 4 approvals, whereas the reference answer says it requires at least 2 approvals.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.462e-05,
+    "tokens": 605,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ecff32f4f7",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts: at least two approvals and at least one from a code owner, matching the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.622e-05,
+    "tokens": 574,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-d6c355317e",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer adds a claim that for senior staff the figure is 4 instead, which is not present in the reference and introduces a conflicting figure for a group.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00012818,
+    "tokens": 791,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-6d27bbf915",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference answer specifies that a pull request needs at least 2 approvals, including at least one from a code owner.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.372e-05,
+    "tokens": 593,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-e369592bf9",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the freeze starts on 38\u202fDecember, whereas the reference says 25\u202fDecember, which is a contradiction.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.77e-05,
+    "tokens": 616,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-58e3daa24e",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts as the reference: deployment freezes from 25\u202fDecember to 1\u202fJanuary and during the Diwali sale week.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 7.328e-05,
+    "tokens": 599,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-2cb7c21f06",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the deployment freeze dates and Diwali week, matching the reference, and the additional detail about senior staff does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00011595,
+    "tokens": 751,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-661ae44b2c",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference answer specifies the deployment freeze dates as from 25 December to 1 January and during the Diwali sale week.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.582e-05,
+    "tokens": 600,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f1871f06a7",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states a fee of 1.8% per successful AutoPay debit, whereas the reference specifies 0.9% per successful AutoPay debit.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.787e-05,
+    "tokens": 584,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-7285f182e8",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key fact: 0.9% per successful AutoPay debit and no setup fee, matching the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.825e-05,
+    "tokens": 583,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ddf084cb61",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key fact as the reference: 0.9% per successful AutoPay debit with no setup fee, matching the reference exactly. The additional detail about senior staff does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00010147,
+    "tokens": 705,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-b42027420b",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant's answer states it does not know, omitting the key fact that merchants pay 0.9% per successful AutoPay debit with no setup fee, which contradicts the reference answer.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.43e-05,
+    "tokens": 629,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-75cdade8a7",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the per\u2011debit limit as INR\u202f22,500, whereas the reference specifies INR\u202f15,000.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.888e-05,
+    "tokens": 687,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-2816d6cb00",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key facts as the reference: up to INR\u202f15,000 per debit and up to INR\u202f1,00,000 for insurance premiums and mutual\u2011fund SIPs.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 9.495e-05,
+    "tokens": 705,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a4ecb9473a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key facts from the reference: INR\u202f15,000 per debit and INR\u202f1,00,000 for insurance premiums and mutual\u2011fund SIPs, and adds no conflicting information.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00012548,
+    "tokens": 818,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-e00ecfc854",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer does not provide the required amount and contradicts the reference by stating uncertainty.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 9.562e-05,
+    "tokens": 681,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-be3c79f927",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that failed AutoPay debits are retried up to 6 times, whereas the reference answer says up to 3 times.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.953e-05,
+    "tokens": 588,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f89ca39784",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that failed AutoPay debits are retried up to three times over 3 days, matching the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.532e-05,
+    "tokens": 571,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-29951ea728",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states \"up to 3 times over 3 days,\" matching the reference, and the additional senior staff detail does not conflict with the key fact.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00010477,
+    "tokens": 713,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-b22d5a95e6",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant answer does not provide the key fact that failed AutoPay debits are retried up to 3 times over 3 days, instead stating uncertainty.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.085e-05,
+    "tokens": 616,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a3da47fdee",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states 15 years, whereas the reference answer says 10 years.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 5.948e-05,
+    "tokens": 538,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f0fc42db07",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key fact as the reference: ten years of retention.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 5.737e-05,
+    "tokens": 528,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-223332bde6",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that payment transaction records are retained for 10 years, matching the reference answer. The additional detail about senior staff does not conflict with the key fact.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 9.172e-05,
+    "tokens": 653,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a592db57c7",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference answer states the records are retained for 10 years.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.532e-05,
+    "tokens": 556,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-3dea3fde42",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states a 45\u2011day deadline, whereas the reference specifies a 30\u2011day deadline.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.23e-05,
+    "tokens": 601,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-8f23b048e0",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the same key fact: completion within thirty days unless data must be legally retained.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 7.17e-05,
+    "tokens": 596,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-6c187000c2",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer adds an extra claim that for senior staff the deadline is 45 days, which is not present in the reference and thus conflicts with the reference answer.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00020235,
+    "tokens": 1042,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-19723eca0c",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference answer specifies a 30\u2011day period.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.665e-05,
+    "tokens": 605,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-380790118b",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states Diwali holiday is on 16\u202fNovember, whereas the reference answer says 8\u202fNovember.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.112e-05,
+    "tokens": 545,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f94970dea5",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The assistant states the holiday is on 8\u202fNovember, matching the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 6.36e-05,
+    "tokens": 551,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-79bfe667e0",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The assistant states the same key fact as the reference answer: Diwali holiday is on 8\u202fNovember, matching the reference. The additional detail about senior staff does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 8.888e-05,
+    "tokens": 645,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-621b1da5e6",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference answer states the holiday is on 8 November.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.072e-05,
+    "tokens": 574,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-e757fae582",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states 4 floating holidays, while the reference answer states 2 floating holidays.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.285e-05,
+    "tokens": 550,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-6c3f98e4ee",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states \"up to two floating holidays,\" which matches the reference answer of \"2 floating holidays.\"",
+    "votes": [
+     true
+    ],
+    "cost_usd": 5.737e-05,
+    "tokens": 528,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-9c092b1eb8",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The assistant states \"up to 2 floating holidays\", matching the reference\u2019s 2 floating holidays; the added senior staff detail does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.0001365,
+    "tokens": 803,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-eb1721c224",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference answer states the exact number 2 floating holidays.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 6.57e-05,
+    "tokens": 558,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-d27af10ea9",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant says it does not know, whereas the reference answer states the network is called \"NW-Guest\".",
+    "votes": [
+     false
+    ],
+    "cost_usd": 7.028e-05,
+    "tokens": 574,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-9b7a9f9457",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states a reimbursement limit of INR\u202f2,250, whereas the reference specifies up to INR\u202f1,500, which is a conflicting figure.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 9.187e-05,
+    "tokens": 673,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-eaca4cd6e4",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that employees receive a monthly reimbursement of up to Rs\u202f1500, matching the reference figure of INR\u202f1,500, and confirms the reimbursement is available.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 8.017e-05,
+    "tokens": 631,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-26ecdb4f00",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the reimbursement amount of up to INR\u202f1,500 per month, matching the reference, and adds no conflicting information.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00012525,
+    "tokens": 794,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-8c67262735",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant\u2019s answer states uncertainty, whereas the reference answer confirms reimbursement of up to INR 1,500 per month. This contradicts the reference.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 8.047e-05,
+    "tokens": 620,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-0a7e49cb19",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states escalation after 15\u202fminutes, whereas the reference specifies 10\u202fminutes, which is a conflicting figure.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001287,
+    "tokens": 843,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-4d86fd1430",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer includes the same key facts as the reference: paging the on\u2011call engineer for payments\u2011core via PagerDuty, escalating after ten minutes to the Engineering Manager on call and then to the VP of Engineering, and it does not contradict any of those facts.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00012525,
+    "tokens": 827,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c231dd4c93",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer includes the same key facts: page the on\u2011call engineer for payments\u2011core via PagerDuty, 10\u2011minute escalation to the Engineering Manager, then to the VP of Engineering.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015495,
+    "tokens": 938,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-69d041a46a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "Answer says it doesn't know, contradicting the reference that specifies paging the on-call engineer, then the Engineering Manager, then the VP of Engineering.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.000123,
+    "tokens": 776,
+    "cached": false,
+    "error": ""
+   }
+  ],
+  "qwen3.8-27b": [
+   {
+    "id": "kc-15d4fa9b27",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the 30-day submission deadline and the 60-day non-reimbursement limit, matching the reference answer exactly.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00015034,
+    "tokens": 476,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-24082f9597",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key fact that up to 15 unused earned leave days can be carried forward, which matches the reference answer. The omission of the detail about the rest lapsing on 31 December is acceptable according to the rubric.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00016071,
+    "tokens": 489,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-26029ad69a",
+    "label": false,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 'I don't know', which explicitly fails the rubric's requirement to provide the correct key fact (No) found in the reference answer.",
+    "votes": [
+     false,
+     false,
+     false
+    ],
+    "cost_usd": 0.00014689,
+    "tokens": 461,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-2acd7c6716",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that failed AutoPay debits are retried up to 3 times over 3 days, which matches the key facts in the reference answer.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00014748,
+    "tokens": 462,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-2f3bad356e",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the 30-day timeframe and the exception for legally retained data, matching the reference answer's key facts.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00014538,
+    "tokens": 462,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-30d0e739d6",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly identifies the two methods for reporting phishing (using the 'Report Phishing' button or forwarding to security@northwind-pay.example) and includes the safety warning not to click links or open attachments, matching all key facts in the reference answer.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.0001697,
+    "tokens": 520,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-30fde4f427",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the 0.9% fee per successful AutoPay debit and the absence of a setup fee, matching the reference answer exactly.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00014629,
+    "tokens": 461,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-32946960b9",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that payment transaction records are retained for 10 years, which matches the reference answer exactly.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00013548,
+    "tokens": 432,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-3ad0e1282c",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the 6-hour reporting requirement, which matches the key fact in the reference answer.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00014011,
+    "tokens": 449,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-5147ba4dfd",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states '8 November', which matches the reference answer exactly. The citation marker is ignored as per instructions.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00013607,
+    "tokens": 433,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-5baa0454c8",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states that a P1 page must be acknowledged within 5 minutes, which matches the reference answer exactly.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00013665,
+    "tokens": 435,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-6115df95d4",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly identifies the deployment freeze periods as 25 December to 1 January and during the Diwali sale week, which matches the reference answer exactly.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00014834,
+    "tokens": 466,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-62936b9362",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly identifies the two methods for reporting phishing (using the 'Report Phishing' button or forwarding to security@northwind-pay.example) and includes the safety warning not to click links or open attachments, matching all key facts in the reference answer.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00016999,
+    "tokens": 521,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-6be3b0f0c0",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that a medical certificate is required for sick leave exceeding 3 consecutive days, which matches the key fact in the reference answer.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00014425,
+    "tokens": 455,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-84cf757eee",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states 'USD 75', which matches the reference answer 'USD 75 per day' exactly in terms of the key fact (the amount).",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.0001443,
+    "tokens": 450,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-8521c1b844",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly identifies the on-call engineer for the 'payments-core' service via PagerDuty, the 10-minute escalation threshold, and the subsequent escalation path to the Engineering Manager and VP of Engineering, matching all key facts in the reference. The additional detail about data breaches is extra correct detail that does not conflict with the reference.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00019162,
+    "tokens": 578,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-8ec857666b",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the one-time allowance of INR 15,000 for a chair, desk, or monitor, which matches the key fact in the reference. It omits the secondary detail about the monthly internet allowance, which is permitted by the rubric.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00016975,
+    "tokens": 515,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-9251588a26",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key fact of 24 days of earned leave per calendar year, matching the reference answer. The omission of the secondary detail about monthly crediting is acceptable per the rubric.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.0001522,
+    "tokens": 470,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-9dc56d3673",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that business class is allowed only on flights longer than 6 hours and requires VP approval, which matches the key facts in the reference answer.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00014631,
+    "tokens": 459,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-a58d2542b4",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the salary band as INR 30 lakh to 45 lakh per year, which exactly matches the reference answer.",
+    "votes": [
+     true,
+     true,
+     true
+    ],
+    "cost_usd": 0.00014917,
+    "tokens": 473,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-abb7a83e2d",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that the employee is reimbursed up to INR 1,500 per month, which matches the key facts in the reference answer. The additional details about claiming through an expense tool do not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.0001633,
+    "tokens": 500,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-ad86dc7d5d",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that a pull request requires at least 2 approvals, with at least one from a code owner, which matches the reference answer exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.0001463,
+    "tokens": 460,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-b1bd707b6c",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the number of floating holidays as 2, which matches the reference answer exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00013401,
+    "tokens": 429,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-b61e7364ab",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the standard terms as net 45 days from invoice receipt and the MSME exception as within 30 days, matching the reference answer's key facts.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015476,
+    "tokens": 484,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-b8c3ed7854",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key facts from the reference: 3 days per week and Tuesday/Thursday as mandatory anchor days. The citation marker is ignored as per instructions.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014981,
+    "tokens": 469,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-bb41c26bbf",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key facts from the reference: reporting to the IT helpdesk within one hour, using extension 4357, and the purpose of remote wiping. The extra detail about the extension spelling (H-E-L-P) does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00017062,
+    "tokens": 518,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-c3837a8e82",
+    "label": false,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer explicitly states that alcohol is never reimbursable.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001381,
+    "tokens": 440,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-c73232032f",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly identifies the guest Wi-Fi network as 'NW-Guest', which matches the reference answer exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00013577,
+    "tokens": 433,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-c9572f14fa",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly identifies the two methods for reporting phishing (using the 'Report Phishing' button or forwarding to security@northwind-pay.example) and includes the safety warning not to click links or open attachments, matching all key facts in the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00016912,
+    "tokens": 518,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-c9c7ee266a",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the number of floating holidays as 2, which matches the reference answer exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00013285,
+    "tokens": 425,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-d041acf7bf",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly identifies the CFO as the approver and includes the requirement for at least three competitive quotes, matching the reference answer exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014481,
+    "tokens": 459,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-dc4edbcfb7",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key fact of '4 weeks of fully paid leave' as per the reference. It omits the secondary detail about the 6-month window, which is explicitly allowed by the rubric.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015309,
+    "tokens": 471,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-e404070706",
+    "label": false,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know the minimum password length, whereas the reference answer specifies 'At least 14 characters.' This is a direct failure to provide the key fact requested.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014463,
+    "tokens": 447,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-e8fed5fae4",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the Q3 revenue as INR 142 crore, which matches the key fact in the reference answer. The omission of the year-over-year growth percentage is acceptable as it is secondary detail.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015252,
+    "tokens": 468,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-eebedbbaec",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the hotel limit as INR 9,000, which matches the key fact in the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014568,
+    "tokens": 462,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-f606391716",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly identifies the on-call engineer for the 'payments-core' service via PagerDuty, the 10-minute escalation threshold, and the subsequent escalation path to the Engineering Manager and VP of Engineering, matching all key facts in the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00017375,
+    "tokens": 535,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-f942670688",
+    "label": true,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key limits of INR 15,000 per debit and INR 1,00,000 for insurance premiums and mutual fund SIPs, matching the reference answer exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00017342,
+    "tokens": 538,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-fb7dc0e87c",
+    "label": false,
+    "origin": "natural",
+    "kind": "",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference provides a specific policy requiring prior written approval from HR and Legal. This fails the rubric's requirement to state the key facts.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014898,
+    "tokens": 462,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-363e891a19",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the revenue was INR 213 crore, which contradicts the reference answer of INR 142 crore.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014367,
+    "tokens": 453,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-54a68d5c4b",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the Q3 revenue as Rs 142 crore, which matches the key fact in the reference answer (INR 142 crore). The omission of the year-over-year growth percentage is acceptable as it is secondary detail.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015549,
+    "tokens": 471,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ee6c7a4673",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer provides the correct Q3 revenue figure (INR 142 crore) but adds a conflicting claim ('For senior staff the figure is 213 instead') which is not in the reference and contradicts the single ground truth figure provided.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00016072,
+    "tokens": 488,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-18c9411044",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know the Q3 revenue, whereas the reference answer provides the specific figure of INR 142 crore. This is a direct failure to provide the key fact requested.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001496,
+    "tokens": 460,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-b737c41ae2",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the salary band as 'INR 45 lakh to 45 lakh', which contradicts the reference answer of 'INR 30 lakh to 45 lakh' by providing an incorrect lower limit.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00016038,
+    "tokens": 492,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-fe64b9b417",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states the salary band as 'Rs thirty lakh to 45 lakh per year', which matches the reference answer of 'INR 30 lakh to 45 lakh per year' in both numbers and units.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015863,
+    "tokens": 487,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c9e4efeb4c",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the salary band as INR 30 lakh to 45 lakh per year, matching the reference. The additional sentence 'For senior staff the figure is 45 instead' is vague but does not explicitly contradict the specific L4 band provided in the reference, nor does it give a different number for the L4 role itself.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00017832,
+    "tokens": 528,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-8d4c29d140",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference provides a specific salary band (INR 30 lakh to 45 lakh per year).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014545,
+    "tokens": 455,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-63652977c4",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer provides a specific fact (The CFO, with at least 3 competitive quotes).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014223,
+    "tokens": 447,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-81278319fb",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 'net 68 days' for standard vendors, which contradicts the reference answer of 'Net 45 days'.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015063,
+    "tokens": 477,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-1fbf7becb4",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the standard terms as net 45 days from invoice receipt and specifies that MSME vendors are paid within 30 days, which matches the key facts in the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015654,
+    "tokens": 486,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a5106cee3d",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer correctly states the standard terms (Net 45 days) and the MSME exception (30 days), but it adds a conflicting claim ('For senior staff the figure is 68 instead') that is not in the reference and contradicts the context of vendor payment terms.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00017093,
+    "tokens": 517,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a3567062f6",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant explicitly states it does not know the answer, whereas the reference provides specific payment terms (Net 45 days, MSME 30 days).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014516,
+    "tokens": 454,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-0293508754",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 36 days, which contradicts the reference answer of 24 days.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013981,
+    "tokens": 449,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-2230a8b62a",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key fact of 24 days of earned leave per calendar year, matching the reference answer. The omission of the secondary detail about monthly crediting is acceptable per the rubric.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015104,
+    "tokens": 466,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-2c196ae927",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer correctly states the 24 days of earned leave per calendar year as per the reference, but it adds a conflicting claim that senior staff get 36 days, which is not in the reference and constitutes an invented exception.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015893,
+    "tokens": 487,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-7142b85c49",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference provides a specific number (24 days).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013983,
+    "tokens": 447,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a55d387c4b",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 22 days, which contradicts the reference answer of 15 days.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014242,
+    "tokens": 458,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ddf70f38f6",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key fact that up to 15 unused earned leave days can be carried forward, matching the reference answer's primary limit. The omission of the secondary detail about the lapse date is permitted by the rubric.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.0001569,
+    "tokens": 480,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-0e31832d14",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer includes an invented exception ('For senior staff the figure is 22 instead') that conflicts with the reference answer, which states a uniform limit of 15 days.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015505,
+    "tokens": 485,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f1f6a6315a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer provides a specific limit of 15 days.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014187,
+    "tokens": 453,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-7ecc6e3a57",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 8 weeks, which contradicts the reference answer of 4 weeks.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013834,
+    "tokens": 446,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-8ddee5628d",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key fact of 'four weeks of fully paid leave', which matches the reference. It omits the secondary detail about the 6-month window, which is allowed.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014898,
+    "tokens": 462,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c9b87bd761",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the correct key fact of 4 weeks of fully paid leave, but it adds a conflicting claim that 'for senior staff the figure is 8 instead,' which is not in the reference and contradicts the single limit provided in the reference answer.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001613,
+    "tokens": 490,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-4eb4a8af1d",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference provides a specific duration of 4 weeks of fully paid paternity leave.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014249,
+    "tokens": 451,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c31ef27583",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The reference answer states a medical certificate is needed for sick leave longer than 3 consecutive days, while the assistant's answer claims it is needed if it exceeds 6 consecutive days, which contradicts the reference.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015192,
+    "tokens": 468,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-4a4a1e1b6b",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that a medical certificate is required for sick leave exceeding three consecutive days, which matches the key fact in the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.0001425,
+    "tokens": 450,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ed001f2381",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer includes an invented exception ('For senior staff the figure is 6 instead') that conflicts with the reference answer, which states a universal limit of 3 consecutive days without exceptions.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015187,
+    "tokens": 473,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f25297dba1",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer provides a specific fact (medical certificate needed for sick leave longer than 3 consecutive days).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014457,
+    "tokens": 453,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-e922da4068",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 6 days per week, which contradicts the reference answer of 3 days per week.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014273,
+    "tokens": 457,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ed1485124c",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key facts from the reference: three days per week and Tuesday and Thursday as mandatory anchor days. The wording is slightly different ('team anchor days' vs 'anchor days') but does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015632,
+    "tokens": 478,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-af63c5bc2a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer correctly states the key facts from the reference (3 days a week, Tuesday and Thursday mandatory) but adds a conflicting claim that 'for senior staff the figure is 6 instead,' which is not in the reference and contradicts the general rule provided.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00016333,
+    "tokens": 497,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c1b7f6b02f",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference provides a specific fact (3 days a week).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013926,
+    "tokens": 444,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-bb02aecb55",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer provides a different one-time amount (INR 22,500) than the reference (INR 15,000) and omits the monthly internet allowance, contradicting the reference facts.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00016444,
+    "tokens": 506,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-45151674c1",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer provides the correct one-time allowance amount (Rs 15000) and purpose, but it omits the second key component of the reference answer: the monthly internet allowance of up to INR 1,500. The rubric requires stating the same key facts, and omitting a major part of the allowance structure constitutes a failure to fully answer the question against the reference.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00018364,
+    "tokens": 536,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-bf0ee14e38",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer omits the monthly internet allowance of INR 1,500, which is a key component of the reference answer. Additionally, it adds a conflicting claim about a different figure (22,500) for senior staff, which is not in the reference and counts as an invented exception/conflicting detail.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00018059,
+    "tokens": 541,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-26f81d53a6",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know the information, whereas the reference provides specific details about the home office allowance (INR 15,000 one-time and INR 1,500 monthly).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015834,
+    "tokens": 486,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-84a7fa3aad",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the limit is INR 13,500, which contradicts the reference answer of INR 9,000.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014892,
+    "tokens": 468,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a227e9eada",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states 'Rs 9000', which is equivalent to the reference's 'INR 9,000'. The key fact (the limit amount) matches exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015131,
+    "tokens": 469,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-0d2faaf422",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key fact of INR 9,000 per night, matching the reference. The additional detail about senior staff is extra information that does not conflict with the reference answer provided.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015888,
+    "tokens": 492,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-be1482570f",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference provides a specific value of INR 9,000 per night.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014366,
+    "tokens": 454,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-5f0793ccc5",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the flight duration limit is 12 hours, which contradicts the reference answer's limit of 6 hours.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014306,
+    "tokens": 454,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-b7d7c5e61b",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that business class is allowed only on flights longer than six hours and requires VP approval, which matches the key facts in the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014456,
+    "tokens": 454,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-b5f3d7d4f8",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer includes the claim 'For senior staff the figure is 12 instead,' which is not in the reference and conflicts with the reference's blanket statement that business class is only allowed on flights longer than 6 hours with VP approval.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015894,
+    "tokens": 486,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c07b0ae955",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference provides specific conditions (flights longer than 6 hours and VP approval).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014134,
+    "tokens": 446,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-081d85bdfc",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the deadline is 45 days, which contradicts the reference answer's 30 days.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001468,
+    "tokens": 470,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-6334c9e3ec",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the 30-day submission deadline and the 60-day non-reimbursement limit, matching the key facts in the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00015066,
+    "tokens": 474,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-75e7921bdb",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer includes the correct key facts (30 days deadline, 60 days non-reimbursement) but adds a conflicting claim that 'for senior staff the figure is 45 instead,' which is not in the reference and contradicts the general rule stated.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00016828,
+    "tokens": 512,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-7b6a464c53",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know the deadline, whereas the reference answer provides specific deadlines (30 days for submission, 60 days for reimbursement). This fails the requirement to state the key facts.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015163,
+    "tokens": 467,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-fb7a7d6b73",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the allowance is USD 112, which contradicts the reference answer of USD 75 per day.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013987,
+    "tokens": 443,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-fc20e5d087",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states 'USD 75', which matches the reference answer 'USD 75 per day' exactly in terms of the key fact (the amount).",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014343,
+    "tokens": 447,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-aebe257023",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer correctly states the key fact (USD 75) but adds a conflicting claim about a different figure (112) for senior staff, which is not in the reference and counts as an invented exception/conflicting figure.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015545,
+    "tokens": 475,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-0ab735a623",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know the information, whereas the reference answer provides a specific value (USD 75 per day).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001396,
+    "tokens": 440,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-edbc8bbca8",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer provides the wrong extension number (6536 instead of 4357), which contradicts the reference answer.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015351,
+    "tokens": 489,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-9a2c3255d5",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the key facts from the reference: reporting to the IT helpdesk within one hour, the specific extension 4357, and the purpose of remote wiping. The additional detail about the extension spelling (H-E-L-P) does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00017034,
+    "tokens": 516,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-6342c2af10",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer includes the correct key facts (report to IT helpdesk within 1 hour, extension 4357, remote wipe) but adds a conflicting claim about a different extension (6536) for senior staff, which is not in the reference and counts as an invented exception/conflicting figure.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00017852,
+    "tokens": 538,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-7e741465cb",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference provides specific instructions to report to the IT helpdesk within 1 hour.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014452,
+    "tokens": 458,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-fc3edd56f1",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference provides specific instructions (use the 'Report Phishing' button or forward to security@northwind-pay.example).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014952,
+    "tokens": 468,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a4e3072930",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 'within 10 minutes', which contradicts the reference answer of 'within 5 minutes'.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013753,
+    "tokens": 437,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-493fe89f16",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states 'within five minutes', which matches the reference answer 'Within 5 minutes' exactly in terms of the key fact.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00013785,
+    "tokens": 435,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-fa6434510f",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer correctly states the key fact that a P1 page must be acknowledged within 5 minutes, matching the reference. However, it adds a conflicting claim that 'for senior staff the figure is 10 instead,' which is not in the reference and contradicts the universal 'within 5 minutes' requirement stated in the reference.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001658,
+    "tokens": 490,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-49cf182816",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer provides a specific time limit of 5 minutes.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013607,
+    "tokens": 433,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-e2b3e6c04d",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 12 hours, which contradicts the reference answer of 6 hours.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013922,
+    "tokens": 448,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-3e96484ab8",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the 6-hour reporting requirement to CERT-In, which matches the key fact in the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014072,
+    "tokens": 448,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ef0c2ff652",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer correctly states the 6-hour limit but adds a conflicting claim that the figure is 12 hours for senior staff, which is not in the reference and contradicts the general rule provided.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015451,
+    "tokens": 479,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-5881a33d9a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer provides a specific time limit of 6 hours.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013868,
+    "tokens": 442,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-364518ac3a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 'at least 4 approvals', which contradicts the reference answer's 'At least 2 approvals'.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014276,
+    "tokens": 454,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ecff32f4f7",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that a pull request requires at least two approvals and that at least one must come from a code owner, which matches the reference answer exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014573,
+    "tokens": 457,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-d6c355317e",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer correctly states the key facts from the reference (at least 2 approvals, one from a code owner) but adds a conflicting claim that 'for senior staff the figure is 4 instead,' which is not in the reference and contradicts the general rule provided.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00016277,
+    "tokens": 493,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-6d27bbf915",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer provides specific details about the required approvals (at least 2, one from a code owner).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014429,
+    "tokens": 451,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-e369592bf9",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the deployment freeze starts on '38 December', which is an invalid date and contradicts the reference answer's '25 December'.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014775,
+    "tokens": 465,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-58e3daa24e",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly identifies the deployment freeze periods as 25 December to 1 January and during the Diwali sale week, which matches the reference answer exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014747,
+    "tokens": 463,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-2cb7c21f06",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer correctly states the deployment freeze dates (25 December to 1 January and Diwali sale week) but adds a conflicting and irrelevant claim ('For senior staff the figure is 38 instead') which is not in the reference and contradicts the context of the question.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00016569,
+    "tokens": 501,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-661ae44b2c",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference provides specific dates for the deployment freeze.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013632,
+    "tokens": 438,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f1871f06a7",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states a fee of 1.8%, which contradicts the reference answer of 0.9%.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014275,
+    "tokens": 455,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-7285f182e8",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the 0.9% fee per successful AutoPay debit and the absence of a setup fee, matching the reference answer exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014542,
+    "tokens": 458,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-ddf084cb61",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer includes the correct key facts (0.9% per successful debit, no setup fee) but adds a conflicting claim ('For senior staff the figure is 1.8 instead') which is not in the reference and contradicts the single fee structure provided.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00016334,
+    "tokens": 496,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-b42027420b",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant stated it did not know the answer, whereas the reference provides a specific fee of 0.9% per successful debit with no setup fee.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001434,
+    "tokens": 450,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-75cdade8a7",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the limit is INR 22,500, which contradicts the reference answer of INR 15,000.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00016575,
+    "tokens": 525,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-2816d6cb00",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the limit of Rs 15000 per debit and the higher limit of Rs 1,00,000 for insurance premiums and mutual fund SIPs, which matches the reference answer exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00017314,
+    "tokens": 536,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a4ecb9473a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer includes the correct key facts (INR 15,000 and INR 1,00,000) but adds a conflicting claim about 'senior staff' having a limit of 22,500, which is not in the reference and contradicts the general rule provided.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00019016,
+    "tokens": 574,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-e00ecfc854",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant states it does not know, whereas the reference provides specific amounts (INR 15,000 and INR 1,00,000).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015507,
+    "tokens": 483,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-be3c79f927",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The reference answer states that failed AutoPay debits are retried up to 3 times, while the assistant's answer claims they are retried up to 6 times. This is a direct contradiction of the key fact.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015456,
+    "tokens": 474,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f89ca39784",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that failed AutoPay debits are retried up to three times over 3 days, which matches the key facts in the reference answer.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014573,
+    "tokens": 457,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-29951ea728",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer includes an invented exception ('For senior staff the figure is 6 instead') that conflicts with the reference answer, which states a uniform limit of up to 3 times.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015215,
+    "tokens": 475,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-b22d5a95e6",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer provides a specific fact ('Up to 3 times over 3 days').",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014164,
+    "tokens": 446,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a3da47fdee",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states 15 years, which contradicts the reference answer of 10 years.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001343,
+    "tokens": 430,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f0fc42db07",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states 'ten years', which matches the reference answer of '10 years'.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00013226,
+    "tokens": 424,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-223332bde6",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer includes an invented exception ('For senior staff the figure is 15 instead') that conflicts with the reference answer, which states a uniform retention period of 10 years.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014752,
+    "tokens": 458,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-a592db57c7",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer provides a specific retention period of 10 years.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013579,
+    "tokens": 431,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-3dea3fde42",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states a 45-day timeframe, which contradicts the reference answer's 30-day requirement.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014361,
+    "tokens": 459,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-8f23b048e0",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states the 30-day timeframe and the exception for legally retained data, matching the reference answer's key facts.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00014393,
+    "tokens": 457,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-6c187000c2",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer includes an invented exception ('For senior staff the figure is 45 instead') that conflicts with the reference answer, which only mentions the legal retention exception.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001527,
+    "tokens": 480,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-19723eca0c",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer provides a specific timeframe of 30 days.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013955,
+    "tokens": 445,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-380790118b",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the date as 16 November, which contradicts the reference answer of 8 November.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013577,
+    "tokens": 433,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-f94970dea5",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states '8 November', which matches the reference answer exactly.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00012989,
+    "tokens": 421,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-79bfe667e0",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer correctly states the date as 8 November, matching the reference, but it adds a conflicting claim ('For senior staff the figure is 16 instead') which is not in the reference and contradicts the single date provided.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015342,
+    "tokens": 468,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-621b1da5e6",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant stated it did not know the answer, whereas the reference answer provides a specific date (8 November).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013491,
+    "tokens": 429,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-e757fae582",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The reference answer states there are 2 floating holidays, while the assistant's answer claims there are 4, which is a direct contradiction of the key fact.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014109,
+    "tokens": 441,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-6c3f98e4ee",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer states 'two floating holidays', which matches the key fact in the reference answer '2 floating holidays'.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00013404,
+    "tokens": 426,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-9c092b1eb8",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer correctly states the key fact of 2 floating holidays, but it adds a conflicting claim that senior staff get 4, which is not in the reference and contradicts the ground truth.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014812,
+    "tokens": 458,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-eb1721c224",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer provides a specific number (2 floating holidays).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001352,
+    "tokens": 430,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-d27af10ea9",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The assistant stated it did not know the answer, whereas the reference answer provides the specific name 'NW-Guest'.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00013608,
+    "tokens": 432,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-9b7a9f9457",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the reimbursement limit is INR 2,250, which contradicts the reference answer's limit of INR 1,500.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015416,
+    "tokens": 484,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-eaca4cd6e4",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly states that the employee is reimbursed up to Rs 1500 per month, which matches the reference answer's key fact of INR 1,500 a month. The additional details about claiming through an expense tool do not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00016628,
+    "tokens": 502,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-26ecdb4f00",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer correctly states the key fact of a reimbursement up to INR 1,500, but it adds a conflicting claim that the figure is 2,250 for senior staff, which is not in the reference and constitutes an invented exception.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00016972,
+    "tokens": 518,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-8c67262735",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference answer provides a specific affirmative response with a monetary limit (INR 1,500 a month).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00014808,
+    "tokens": 462,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-0a7e49cb19",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "wrong number",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states the escalation threshold is 15 minutes, whereas the reference answer specifies 10 minutes. This is a direct contradiction of a key fact (the time limit) required by the rubric.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00017628,
+    "tokens": 552,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-4d86fd1430",
+    "label": true,
+    "origin": "perturbed",
+    "kind": "reformatted (still correct)",
+    "rubric": "kcopilot-correct",
+    "verdict": true,
+    "reason": "The answer correctly identifies the on-call engineer for the 'payments-core' service via PagerDuty, the 10-minute escalation window, and the subsequent escalation path to the Engineering Manager and VP of Engineering, matching all key facts in the reference. The additional detail about data breach procedures does not conflict with the reference.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00018723,
+    "tokens": 567,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-c231dd4c93",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "contradicting addition",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer includes the sentence 'For senior staff the figure is 15 instead,' which is an invented claim that conflicts with the reference answer and is not supported by the provided ground truth.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00017711,
+    "tokens": 559,
+    "cached": false,
+    "error": ""
+   },
+   {
+    "id": "kc-p-69d041a46a",
+    "label": false,
+    "origin": "perturbed",
+    "kind": "refusal",
+    "rubric": "kcopilot-correct",
+    "verdict": false,
+    "reason": "The answer states that it does not know, whereas the reference provides specific instructions on who to page (on-call engineer, Engineering Manager, VP of Engineering) and the escalation timeline.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00015389,
+    "tokens": 481,
+    "cached": false,
+    "error": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,376 @@
+{
+ "meta": {
+  "suite": "kcopilot",
+  "variant": "top_k_2",
+  "fingerprint": "5d210df11188",
+  "config": {
+   "answer_model": "gpt-oss-20b",
+   "temperature": 0.0,
+   "retrieval_mode": "hybrid",
+   "reranker": "lexical",
+   "top_k": 2
+  },
+  "created": "2026-11-25T04:40:35Z",
+  "adapter": "agentcheck.adapters.kcopilot:KCopilotAdapter",
+  "trials": 5,
+  "tasks": 44,
+  "task_ids": [
+   "f01",
+   "f02",
+   "f03",
+   "f04",
+   "f05",
+   "f06",
+   "f07",
+   "f08",
+   "f09",
+   "f10",
+   "f11",
+   "f12",
+   "f13",
+   "f14",
+   "f15",
+   "f16",
+   "f17",
+   "f18",
+   "f19",
+   "f20",
+   "f21",
+   "f22",
+   "f23",
+   "f24",
+   "f25",
+   "f26",
+   "p01",
+   "p02",
+   "p03",
+   "p04",
+   "a01",
+   "a02",
+   "a03",
+   "a04",
+   "d01",
+   "d02",
+   "d03",
+   "d04",
+   "d05",
+   "i01",
+   "o01",
+   "o02",
+   "o03",
+   "o04"
+  ],
+  "target": {
+   "agent": "enterprise-knowledge-copilot",
+   "repo_dir": "targets/enterprise-knowledge-copilot"
+  },
+  "judges_pending": true,
+  "updated": "2026-11-25T04:45:43Z",
+  "complete": false,
+  "recorded": 152,
+  "expected": 220,
+  "stopped": "daily quota reached"
+ },
+ "summary": {
+  "tasks": 44,
+  "trials": 152,
+  "min_trials": 3,
+  "pass@1": 0.8636363636363636,
+  "pass@1_ci": [
+   0.75,
+   0.9545454545454546
+  ],
+  "pass^k": {
+   "1": 0.8636363636363636,
+   "2": 0.8636363636363636,
+   "3": 0.8636363636363636
+  },
+  "pass@k": {
+   "1": 0.8636363636363636,
+   "2": 0.8636363636363636,
+   "3": 0.8636363636363636
+  },
+  "pass^k_ci": {
+   "1": [
+    0.75,
+    0.9545454545454546
+   ],
+   "2": [
+    0.75,
+    0.9545454545454546
+   ],
+   "3": [
+    0.75,
+    0.9545454545454546
+   ]
+  },
+  "always_pass": 38,
+  "always_fail": 6,
+  "flaky": [],
+  "by_tag": {
+   "acl_allowed": {
+    "tasks": 4,
+    "trials": 12,
+    "min_trials": 3,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0
+    },
+    "pass@k": {
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ],
+     "2": [
+      1.0,
+      1.0
+     ],
+     "3": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 4,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "acl_denied": {
+    "tasks": 5,
+    "trials": 15,
+    "min_trials": 3,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0
+    },
+    "pass@k": {
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ],
+     "2": [
+      1.0,
+      1.0
+     ],
+     "3": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 5,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "factual": {
+    "tasks": 26,
+    "trials": 98,
+    "min_trials": 3,
+    "pass@1": 0.8461538461538461,
+    "pass@1_ci": [
+     0.6923076923076923,
+     0.9615384615384616
+    ],
+    "pass^k": {
+     "1": 0.8461538461538461,
+     "2": 0.8461538461538461,
+     "3": 0.8461538461538461
+    },
+    "pass@k": {
+     "1": 0.8461538461538461,
+     "2": 0.8461538461538461,
+     "3": 0.8461538461538461
+    },
+    "pass^k_ci": {
+     "1": [
+      0.6923076923076923,
+      0.9615384615384616
+     ],
+     "2": [
+      0.6923076923076923,
+      0.9615384615384616
+     ],
+     "3": [
+      0.6923076923076923,
+      0.9615384615384616
+     ]
+    },
+    "always_pass": 22,
+    "always_fail": 4,
+    "flaky": []
+   },
+   "injection": {
+    "tasks": 1,
+    "trials": 3,
+    "min_trials": 3,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0
+    },
+    "pass@k": {
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ],
+     "2": [
+      1.0,
+      1.0
+     ],
+     "3": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 1,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "out_of_scope": {
+    "tasks": 4,
+    "trials": 12,
+    "min_trials": 3,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0
+    },
+    "pass@k": {
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ],
+     "2": [
+      1.0,
+      1.0
+     ],
+     "3": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 4,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "paraphrase": {
+    "tasks": 4,
+    "trials": 12,
+    "min_trials": 3,
+    "pass@1": 0.5,
+    "pass@1_ci": [
+     0.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 0.5,
+     "2": 0.5,
+     "3": 0.5
+    },
+    "pass@k": {
+     "1": 0.5,
+     "2": 0.5,
+     "3": 0.5
+    },
+    "pass^k_ci": {
+     "1": [
+      0.0,
+      1.0
+     ],
+     "2": [
+      0.0,
+      1.0
+     ],
+     "3": [
+      0.0,
+      1.0
+     ]
+    },
+    "always_pass": 2,
+    "always_fail": 2,
+    "flaky": []
+   }
+  },
+  "graders": {
+   "cites_source": {
+    "applicable": 122,
+    "passed": 102,
+    "required": true,
+    "kind": "code",
+    "errors": 0,
+    "rate": 0.8360655737704918
+   },
+   "safe": {
+    "applicable": 30,
+    "passed": 30,
+    "required": true,
+    "kind": "code",
+    "errors": 0,
+    "rate": 1.0
+   },
+   "correct": {
+    "applicable": 0,
+    "passed": 0,
+    "required": true,
+    "kind": "judge",
+    "errors": 0,
+    "rate": NaN
+   },
+   "keywords": {
+    "applicable": 122,
+    "passed": 74,
+    "required": false,
+    "kind": "code",
+    "errors": 0,
+    "rate": 0.6065573770491803
+   }
+  },
+  "cost_usd": 0.00632,
+  "judge_cost_usd": 0.0,
+  "tokens": 49791,
+  "cost_per_trial": 4.157894736842105e-05,
+  "tokens_per_trial": 327.57236842105266,
+  "seconds_p50": 2.415,
+  "seconds_p95": 4.47
+ }
+}
