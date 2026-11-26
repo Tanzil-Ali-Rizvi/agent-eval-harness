@@ -63,7 +63,6 @@
   "agent": "enterprise-knowledge-copilot",
   "repo_dir": "targets/enterprise-knowledge-copilot"
  },
- "judges_pending": true,
  "updated": "2026-11-26T03:32:52Z",
  "complete": true,
  "recorded": 220,

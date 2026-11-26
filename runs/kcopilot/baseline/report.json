@@ -64,7 +64,6 @@
    "agent": "enterprise-knowledge-copilot",
    "repo_dir": "targets/enterprise-knowledge-copilot"
   },
-  "judges_pending": true,
   "updated": "2026-11-26T03:32:52Z",
   "complete": true,
   "recorded": 220,
@@ -432,12 +431,12 @@
     "rate": 1.0
    },
    "correct": {
-    "applicable": 0,
-    "passed": 0,
+    "applicable": 170,
+    "passed": 150,
     "required": true,
     "kind": "judge",
     "errors": 0,
-    "rate": NaN
+    "rate": 0.8823529411764706
    },
    "keywords": {
     "applicable": 170,
