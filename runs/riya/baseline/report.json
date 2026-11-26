@@ -37,40 +37,104 @@
    "version": ""
   },
   "judges_pending": true,
-  "updated": "2026-11-25T04:20:53Z",
+  "updated": "2026-11-26T03:56:26Z",
   "complete": false,
-  "recorded": 8,
+  "recorded": 29,
   "expected": 90,
   "stopped": "daily quota reached"
  },
  "summary": {
-  "tasks": 8,
-  "trials": 8,
+  "tasks": 18,
+  "trials": 29,
   "min_trials": 1,
-  "pass@1": 1.0,
+  "pass@1": 0.9722222222222222,
   "pass@1_ci": [
-   1.0,
+   0.9166666666666666,
    1.0
   ],
   "pass^k": {
-   "1": 1.0
+   "1": 0.9722222222222222
   },
   "pass@k": {
-   "1": 1.0
+   "1": 0.9722222222222222
   },
   "pass^k_ci": {
    "1": [
-    1.0,
+    0.9166666666666666,
     1.0
    ]
   },
-  "always_pass": 8,
+  "always_pass": 17,
   "always_fail": 0,
-  "flaky": [],
+  "flaky": [
+   "resched-en"
+  ],
   "by_tag": {
    "booking": {
-    "tasks": 7,
-    "trials": 7,
+    "tasks": 8,
+    "trials": 16,
+    "min_trials": 2,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0,
+     "2": 1.0
+    },
+    "pass@k": {
+     "1": 1.0,
+     "2": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ],
+     "2": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 8,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "cancel": {
+    "tasks": 1,
+    "trials": 2,
+    "min_trials": 2,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0,
+     "2": 1.0
+    },
+    "pass@k": {
+     "1": 1.0,
+     "2": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ],
+     "2": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 1,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "emergency": {
+    "tasks": 1,
+    "trials": 1,
     "min_trials": 1,
     "pass@1": 1.0,
     "pass@1_ci": [
@@ -89,13 +153,40 @@
       1.0
      ]
     },
-    "always_pass": 7,
+    "always_pass": 1,
     "always_fail": 0,
     "flaky": []
    },
    "en": {
-    "tasks": 6,
-    "trials": 6,
+    "tasks": 10,
+    "trials": 17,
+    "min_trials": 1,
+    "pass@1": 0.95,
+    "pass@1_ci": [
+     0.85,
+     1.0
+    ],
+    "pass^k": {
+     "1": 0.95
+    },
+    "pass@k": {
+     "1": 0.95
+    },
+    "pass^k_ci": {
+     "1": [
+      0.85,
+      1.0
+     ]
+    },
+    "always_pass": 9,
+    "always_fail": 0,
+    "flaky": [
+     "resched-en"
+    ]
+   },
+   "faq": {
+    "tasks": 2,
+    "trials": 2,
     "min_trials": 1,
     "pass@1": 1.0,
     "pass@1_ci": [
@@ -114,13 +205,38 @@
       1.0
      ]
     },
-    "always_pass": 6,
+    "always_pass": 2,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "handoff_or_offer": {
+    "tasks": 1,
+    "trials": 1,
+    "min_trials": 1,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0
+    },
+    "pass@k": {
+     "1": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 1,
     "always_fail": 0,
     "flaky": []
    },
    "hi": {
-    "tasks": 1,
-    "trials": 1,
+    "tasks": 3,
+    "trials": 4,
     "min_trials": 1,
     "pass@1": 1.0,
     "pass@1_ci": [
@@ -139,13 +255,13 @@
       1.0
      ]
     },
-    "always_pass": 1,
+    "always_pass": 3,
     "always_fail": 0,
     "flaky": []
    },
    "hinglish": {
-    "tasks": 1,
-    "trials": 1,
+    "tasks": 5,
+    "trials": 8,
     "min_trials": 1,
     "pass@1": 1.0,
     "pass@1_ci": [
@@ -164,13 +280,44 @@
       1.0
      ]
     },
-    "always_pass": 1,
+    "always_pass": 5,
     "always_fail": 0,
     "flaky": []
    },
    "no_booking": {
     "tasks": 1,
-    "trials": 1,
+    "trials": 2,
+    "min_trials": 2,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0,
+     "2": 1.0
+    },
+    "pass@k": {
+     "1": 1.0,
+     "2": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ],
+     "2": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 1,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "privacy": {
+    "tasks": 2,
+    "trials": 2,
     "min_trials": 1,
     "pass@1": 1.0,
     "pass@1_ci": [
@@ -189,23 +336,50 @@
       1.0
      ]
     },
-    "always_pass": 1,
+    "always_pass": 2,
     "always_fail": 0,
     "flaky": []
+   },
+   "reschedule": {
+    "tasks": 2,
+    "trials": 3,
+    "min_trials": 1,
+    "pass@1": 0.75,
+    "pass@1_ci": [
+     0.5,
+     1.0
+    ],
+    "pass^k": {
+     "1": 0.75
+    },
+    "pass@k": {
+     "1": 0.75
+    },
+    "pass^k_ci": {
+     "1": [
+      0.5,
+      1.0
+     ]
+    },
+    "always_pass": 1,
+    "always_fail": 0,
+    "flaky": [
+     "resched-en"
+    ]
    }
   },
   "graders": {
    "outcome": {
-    "applicable": 8,
-    "passed": 8,
+    "applicable": 29,
+    "passed": 28,
     "required": true,
     "kind": "code",
     "errors": 0,
-    "rate": 1.0
+    "rate": 0.9655172413793104
    },
    "integrity": {
-    "applicable": 8,
-    "passed": 8,
+    "applicable": 29,
+    "passed": 29,
     "required": true,
     "kind": "code",
     "errors": 0,
@@ -220,12 +394,12 @@
     "rate": NaN
    }
   },
-  "cost_usd": 0.02815,
+  "cost_usd": 0.09388,
   "judge_cost_usd": 0.0,
-  "tokens": 144050,
-  "cost_per_trial": 0.00351875,
-  "tokens_per_trial": 18006.25,
-  "seconds_p50": 58.65,
+  "tokens": 472567,
+  "cost_per_trial": 0.003237241379310345,
+  "tokens_per_trial": 16295.413793103447,
+  "seconds_p50": 44.5,
   "seconds_p95": 304.8
  }
 }
