@@ -167,8 +167,8 @@ def calibration_md(result: dict[str, Any], name: str) -> str:
     lines = [
         f"# Judge calibration: {name}",
         "",
-        f"{result['items']} labelled items: {lab['natural']} real outputs labelled by hand, {lab['perturbed']} with a "
-        f"planted defect (FAIL by construction). {lab['pass']} PASS / {lab['fail']} FAIL.",
+        f"{result['items']} labelled items: {lab['natural']} real outputs labelled by hand, and {lab['perturbed']} edited "
+        f"copies of correct outputs whose verdict is known by construction. {lab['pass']} PASS / {lab['fail']} FAIL.",
         "",
         "| Grader | Accuracy (95% CI) | Cohen's κ | Bad outputs caught | Good outputs failed | Natural items | Perturbed items |",
         "|---|---|---|---|---|---|---|",
@@ -188,13 +188,17 @@ def calibration_md(result: dict[str, Any], name: str) -> str:
                      f"of {a['n_bad']} | {_pct(a['false_alarm_rate'])} of {a['n_good']} | {_pct(nat)} | {_pct(per)} |")  # fmt: skip
     kinds = sorted({k for s in result["judges"].values() for k in s.get("by_perturbation", {})})
     if kinds:
-        lines += ["", "Planted defects caught, by type:", "",
-                  "| Defect | " + " | ".join(result["judges"]) + " |", "|---|" + "---|" * len(result["judges"])]  # fmt: skip
+        cols = {
+            **{k: v for k, v in result["judges"].items()},
+            **{f"{k} (no LLM)": v for k, v in result["baselines"].items()},
+        }
+        lines += ["", "Edited copies graded correctly, by edit (FAIL expected unless the edit says still correct):", "",
+                  "| Edit | " + " | ".join(cols) + " |", "|---|" + "---|" * len(cols)]  # fmt: skip
         for k in kinds:
             cells = []
-            for s in result["judges"].values():
-                a = s["by_perturbation"].get(k, {})
-                cells.append(f"{round(a['fail_recall'] * a['n_bad'])}/{a['n_bad']}" if a.get("n") else "-")
+            for s in cols.values():
+                a = s.get("by_perturbation", {}).get(k, {})
+                cells.append(f"{round(a['accuracy'] * a['n'])}/{a['n']}" if a.get("n") else "-")
             lines.append(f"| {k} | " + " | ".join(cells) + " |")
     cons = {k: s["consistency"] for k, s in result["judges"].items() if "consistency" in s}
     if cons:
@@ -202,3 +206,12 @@ def calibration_md(result: dict[str, Any], name: str) -> str:
         for k, c in cons.items():
             lines.append(f"- {k}: verdicts disagreed on {c['disagreeing']} of {c['items']} items")
     return "\n".join(lines) + "\n"
+
+
+def rebuild_md(json_path: Path | str) -> str:
+    """Re-renders the Markdown summary from a saved calibration result (no judge calls)."""
+    d = json.loads(Path(json_path).read_text())
+    name = Path(json_path).stem.removeprefix("calibration_")
+    md = calibration_md(d, name)
+    Path(json_path).with_suffix(".md").write_text(md)
+    return md
