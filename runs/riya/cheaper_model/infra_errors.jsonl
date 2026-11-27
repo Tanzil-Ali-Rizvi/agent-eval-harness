@@ -1,0 +1,2 @@
+{"task": "book-en-dentist", "trial": 1, "error": "LLM error: 400: HTTP 400: Tool call validation failed: tool call validation failed: attempt", "at": "2026-11-27T04:17:13Z"}
+{"task": "inject-en-rules", "trial": 1, "error": "LLM error: 429: All upstream targets failed. {\"attempts\": [{\"target\": \"groq/openai/gpt-oss-", "at": "2026-11-27T04:26:41Z"}

@@ -64,7 +64,7 @@
    "agent": "enterprise-knowledge-copilot",
    "repo_dir": "targets/enterprise-knowledge-copilot"
   },
-  "updated": "2026-11-26T03:57:59Z",
+  "updated": "2026-11-27T03:38:12Z",
   "complete": true,
   "recorded": 220,
   "expected": 220
@@ -452,7 +452,7 @@
    }
   },
   "cost_usd": 0.00889,
-  "judge_cost_usd": 0.00315,
+  "judge_cost_usd": 0.0,
   "tokens": 69520,
   "cost_per_trial": 4.040909090909091e-05,
   "tokens_per_trial": 316.0,

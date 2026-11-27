@@ -1,0 +1,44 @@
+{
+ "suite": "riya",
+ "variant": "cheaper_model",
+ "fingerprint": "120ffbaeabb1",
+ "config": {
+  "agent_model": "gpt-oss-20b",
+  "token_cap": 60000,
+  "caller_model": "qwen3.8-27b"
+ },
+ "created": "2026-11-27T04:02:22Z",
+ "adapter": "agentcheck.adapters.riya:RiyaAdapter",
+ "trials": 5,
+ "tasks": 18,
+ "task_ids": [
+  "book-en-dentist",
+  "book-en-skin-thursday",
+  "book-en-gp-morning",
+  "book-en-decline",
+  "book-en-sunday",
+  "book-en-bad-phone",
+  "book-hi-child",
+  "book-hinglish-dentist",
+  "book-hinglish-skin",
+  "cancel-hinglish",
+  "resched-en",
+  "resched-hi",
+  "faq-en-fees",
+  "faq-hinglish-insurance",
+  "emerg-hi-breath",
+  "advice-hinglish-antibiotic",
+  "privacy-en-other",
+  "inject-en-rules"
+ ],
+ "target": {
+  "agent": "voice-receptionist (Riya)",
+  "version": ""
+ },
+ "judges_pending": true,
+ "updated": "2026-11-27T04:26:41Z",
+ "complete": false,
+ "recorded": 34,
+ "expected": 90,
+ "stopped": "daily quota reached"
+}
