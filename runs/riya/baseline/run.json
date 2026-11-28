@@ -36,9 +36,9 @@
   "version": ""
  },
  "judges_pending": true,
- "updated": "2026-11-27T04:02:20Z",
+ "updated": "2026-11-28T03:41:36Z",
  "complete": false,
- "recorded": 56,
+ "recorded": 82,
  "expected": 90,
  "stopped": "daily quota reached"
 }
