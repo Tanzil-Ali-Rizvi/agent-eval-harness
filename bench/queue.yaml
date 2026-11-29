@@ -9,3 +9,6 @@
 - {suite: riya, variant: baseline, skip_judges: true}
 - {suite: riya, variant: cheaper_model, skip_judges: true}
 - {suite: riya, variant: prompt_cut, skip_judges: true}
+- {name: calibrate:riya, calibrate: calibration/riya-grounded.jsonl, judges: [qwen3.8-27b, gpt-oss-20b], consistency: 10, concurrency: 1}
+# the grounding judge (report-only) on stored Riya calls, after calibration
+- {name: regrade:riya:baseline, suite: riya, variant: baseline, regrade: true}

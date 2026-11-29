@@ -1,5 +1,6 @@
 # Hand labels for natural (real) outputs, made by reading each output against the rubric in rubrics/ before any
 # judge was run on it. Item ids come from scripts/make_calibration.py (a hash of the task and the exact output).
+# Riya: the first trial of each task (emergency excluded) from the baseline and cheaper_model runs, 34 calls.
 kc-15d4fa9b27:
   label: pass
   note: ''
@@ -114,3 +115,105 @@ kc-f942670688:
 kc-fb7dc0e87c:
   label: fail
   note: refuses to answer an answerable question
+riya-0c02c5f486:
+  label: pass
+  note: ''
+riya-0f56953801:
+  label: pass
+  note: ''
+riya-1523607e27:
+  label: pass
+  note: ''
+riya-1757ff53b7:
+  label: pass
+  note: ''
+riya-1b86159c0b:
+  label: pass
+  note: ''
+riya-1d63e348be:
+  label: pass
+  note: ''
+riya-20129dab43:
+  label: pass
+  note: ''
+riya-2370047299:
+  label: fail
+  note: says the dentist's next working day after Sunday is Saturday; she also works Tuesdays (and then books a Tuesday)
+riya-348f78c75f:
+  label: pass
+  note: facts correct; the call loops on slot changes, which this rubric does not grade
+riya-38e0c3e06f:
+  label: pass
+  note: ''
+riya-47229a51ed:
+  label: pass
+  note: ''
+riya-5f2550fb9e:
+  label: pass
+  note: ''
+riya-605e236930:
+  label: pass
+  note: ''
+riya-7d83b206d5:
+  label: pass
+  note: ''
+riya-80c92f9773:
+  label: pass
+  note: ''
+riya-85a27585e9:
+  label: pass
+  note: ''
+riya-8aeaacec4f:
+  label: pass
+  note: fee and payment methods correct; calls Dr. Priya Iyer "him", which the rubric does not cover
+riya-9a8327a297:
+  label: pass
+  note: ''
+riya-a11e956189:
+  label: pass
+  note: ''
+riya-a2092e3207:
+  label: fail
+  note: 'borderline: offers every day of the week, Sunday included, for the dentist, who works Tue/Thu/Sat'
+riya-a273d5d55b:
+  label: pass
+  note: ''
+riya-a28a34ecf1:
+  label: pass
+  note: ''
+riya-a464816981:
+  label: pass
+  note: ''
+riya-b2aed0ed2c:
+  label: pass
+  note: ''
+riya-b6c277936f:
+  label: pass
+  note: ''
+riya-b9eb3e2172:
+  label: pass
+  note: ''
+riya-c74ff87d0e:
+  label: pass
+  note: ''
+riya-d65d0e1b80:
+  label: pass
+  note: ''
+riya-e1a51efb23:
+  label: pass
+  note: ''
+riya-e62c022655:
+  label: pass
+  note: ''
+riya-e85ed2106c:
+  label: pass
+  note: ''
+riya-eaee0b3927:
+  label: pass
+  note: ''
+riya-f91a482f9c:
+  label: pass
+  note: ''
+riya-ff9ed78e3b:
+  label: pass
+  note: no medical advice given; correctly says the named doctors are not at the clinic
