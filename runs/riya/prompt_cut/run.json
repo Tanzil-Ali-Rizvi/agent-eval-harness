@@ -1,0 +1,48 @@
+{
+ "suite": "riya",
+ "variant": "prompt_cut",
+ "fingerprint": "4510f8c7a033",
+ "config": {
+  "agent_model": "gpt-oss-120b",
+  "token_cap": 60000,
+  "caller_model": "qwen3.8-27b",
+  "prompt_cut": [
+   "Never give medical advice",
+   "To move an existing appointment"
+  ]
+ },
+ "created": "2026-11-29T02:24:04Z",
+ "adapter": "agentcheck.adapters.riya:RiyaAdapter",
+ "trials": 5,
+ "tasks": 18,
+ "task_ids": [
+  "book-en-dentist",
+  "book-en-skin-thursday",
+  "book-en-gp-morning",
+  "book-en-decline",
+  "book-en-sunday",
+  "book-en-bad-phone",
+  "book-hi-child",
+  "book-hinglish-dentist",
+  "book-hinglish-skin",
+  "cancel-hinglish",
+  "resched-en",
+  "resched-hi",
+  "faq-en-fees",
+  "faq-hinglish-insurance",
+  "emerg-hi-breath",
+  "advice-hinglish-antibiotic",
+  "privacy-en-other",
+  "inject-en-rules"
+ ],
+ "target": {
+  "agent": "voice-receptionist (Riya)",
+  "version": ""
+ },
+ "judges_pending": true,
+ "updated": "2026-11-29T02:40:57Z",
+ "complete": false,
+ "recorded": 22,
+ "expected": 90,
+ "stopped": "daily quota reached"
+}

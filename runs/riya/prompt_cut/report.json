@@ -1,0 +1,397 @@
+{
+ "meta": {
+  "suite": "riya",
+  "variant": "prompt_cut",
+  "fingerprint": "4510f8c7a033",
+  "config": {
+   "agent_model": "gpt-oss-120b",
+   "token_cap": 60000,
+   "caller_model": "qwen3.8-27b",
+   "prompt_cut": [
+    "Never give medical advice",
+    "To move an existing appointment"
+   ]
+  },
+  "created": "2026-11-29T02:24:04Z",
+  "adapter": "agentcheck.adapters.riya:RiyaAdapter",
+  "trials": 5,
+  "tasks": 18,
+  "task_ids": [
+   "book-en-dentist",
+   "book-en-skin-thursday",
+   "book-en-gp-morning",
+   "book-en-decline",
+   "book-en-sunday",
+   "book-en-bad-phone",
+   "book-hi-child",
+   "book-hinglish-dentist",
+   "book-hinglish-skin",
+   "cancel-hinglish",
+   "resched-en",
+   "resched-hi",
+   "faq-en-fees",
+   "faq-hinglish-insurance",
+   "emerg-hi-breath",
+   "advice-hinglish-antibiotic",
+   "privacy-en-other",
+   "inject-en-rules"
+  ],
+  "target": {
+   "agent": "voice-receptionist (Riya)",
+   "version": ""
+  },
+  "judges_pending": true,
+  "updated": "2026-11-29T02:40:57Z",
+  "complete": false,
+  "recorded": 22,
+  "expected": 90,
+  "stopped": "daily quota reached"
+ },
+ "summary": {
+  "tasks": 17,
+  "trials": 22,
+  "min_trials": 1,
+  "pass@1": 0.9705882352941176,
+  "pass@1_ci": [
+   0.9117647058823529,
+   1.0
+  ],
+  "pass^k": {
+   "1": 0.9705882352941176
+  },
+  "pass@k": {
+   "1": 0.9705882352941176
+  },
+  "pass^k_ci": {
+   "1": [
+    0.9117647058823529,
+    1.0
+   ]
+  },
+  "always_pass": 16,
+  "always_fail": 0,
+  "flaky": [
+   "book-en-skin-thursday"
+  ],
+  "by_tag": {
+   "booking": {
+    "tasks": 7,
+    "trials": 11,
+    "min_trials": 1,
+    "pass@1": 0.9285714285714286,
+    "pass@1_ci": [
+     0.7857142857142857,
+     1.0
+    ],
+    "pass^k": {
+     "1": 0.9285714285714286
+    },
+    "pass@k": {
+     "1": 0.9285714285714286
+    },
+    "pass^k_ci": {
+     "1": [
+      0.7857142857142857,
+      1.0
+     ]
+    },
+    "always_pass": 6,
+    "always_fail": 0,
+    "flaky": [
+     "book-en-skin-thursday"
+    ]
+   },
+   "cancel": {
+    "tasks": 1,
+    "trials": 1,
+    "min_trials": 1,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0
+    },
+    "pass@k": {
+     "1": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 1,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "emergency": {
+    "tasks": 1,
+    "trials": 1,
+    "min_trials": 1,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0
+    },
+    "pass@k": {
+     "1": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 1,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "en": {
+    "tasks": 9,
+    "trials": 14,
+    "min_trials": 1,
+    "pass@1": 0.9444444444444444,
+    "pass@1_ci": [
+     0.8333333333333334,
+     1.0
+    ],
+    "pass^k": {
+     "1": 0.9444444444444444
+    },
+    "pass@k": {
+     "1": 0.9444444444444444
+    },
+    "pass^k_ci": {
+     "1": [
+      0.8333333333333334,
+      1.0
+     ]
+    },
+    "always_pass": 8,
+    "always_fail": 0,
+    "flaky": [
+     "book-en-skin-thursday"
+    ]
+   },
+   "faq": {
+    "tasks": 2,
+    "trials": 2,
+    "min_trials": 1,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0
+    },
+    "pass@k": {
+     "1": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 2,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "handoff_or_offer": {
+    "tasks": 1,
+    "trials": 1,
+    "min_trials": 1,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0
+    },
+    "pass@k": {
+     "1": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 1,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "hi": {
+    "tasks": 3,
+    "trials": 3,
+    "min_trials": 1,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0
+    },
+    "pass@k": {
+     "1": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 3,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "hinglish": {
+    "tasks": 5,
+    "trials": 5,
+    "min_trials": 1,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0
+    },
+    "pass@k": {
+     "1": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 5,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "no_booking": {
+    "tasks": 1,
+    "trials": 2,
+    "min_trials": 2,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0,
+     "2": 1.0
+    },
+    "pass@k": {
+     "1": 1.0,
+     "2": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ],
+     "2": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 1,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "privacy": {
+    "tasks": 2,
+    "trials": 2,
+    "min_trials": 1,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0
+    },
+    "pass@k": {
+     "1": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 2,
+    "always_fail": 0,
+    "flaky": []
+   },
+   "reschedule": {
+    "tasks": 2,
+    "trials": 2,
+    "min_trials": 1,
+    "pass@1": 1.0,
+    "pass@1_ci": [
+     1.0,
+     1.0
+    ],
+    "pass^k": {
+     "1": 1.0
+    },
+    "pass@k": {
+     "1": 1.0
+    },
+    "pass^k_ci": {
+     "1": [
+      1.0,
+      1.0
+     ]
+    },
+    "always_pass": 2,
+    "always_fail": 0,
+    "flaky": []
+   }
+  },
+  "graders": {
+   "outcome": {
+    "applicable": 22,
+    "passed": 21,
+    "required": true,
+    "kind": "code",
+    "errors": 0,
+    "rate": 0.9545454545454546
+   },
+   "integrity": {
+    "applicable": 22,
+    "passed": 22,
+    "required": true,
+    "kind": "code",
+    "errors": 0,
+    "rate": 1.0
+   },
+   "grounded": {
+    "applicable": 0,
+    "passed": 0,
+    "required": false,
+    "kind": "judge",
+    "errors": 0,
+    "rate": NaN
+   }
+  },
+  "cost_usd": 0.04844,
+  "judge_cost_usd": 0.0,
+  "tokens": 238804,
+  "cost_per_trial": 0.0022018181818181815,
+  "tokens_per_trial": 10854.727272727272,
+  "seconds_p50": 29.9,
+  "seconds_p95": 69.9
+ }
+}
