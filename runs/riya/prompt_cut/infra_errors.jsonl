@@ -1,2 +1,3 @@
 {"task": "book-en-bad-phone", "trial": 0, "error": "LLM error: 429: All upstream targets failed. {\"attempts\": [{\"target\": \"groq/openai/gpt-oss-", "at": "2026-11-29T02:30:36Z"}
 {"task": "book-en-bad-phone", "trial": 1, "error": "LLM error: 429: All upstream targets failed. {\"attempts\": [{\"target\": \"groq/openai/gpt-oss-", "at": "2026-11-29T02:40:57Z"}
+{"task": "book-hinglish-skin", "trial": 2, "error": "LLM error: 429: All upstream targets failed. {\"attempts\": [{\"target\": \"groq/openai/gpt-oss-", "at": "2026-11-30T03:07:01Z"}

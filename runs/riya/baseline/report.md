@@ -1,6 +1,6 @@
 ## riya / baseline
 
-18 tasks × 5+ trials (90 graded trials) · **judges not applied yet**
+18 tasks × 5+ trials (90 graded trials)
 
 | | Score |
 |---|---|
@@ -15,7 +15,7 @@ pass^k for k = 1…5: 95.6% → 92.8% → 91.1% → 90.0% → 88.9%
 
 | Report-only grader | Pass rate |
 |---|---|
-| grounded (judge) | n/a of 0 |
+| grounded (judge) | 100.0% of 85 |
 
 | Tag | Tasks | pass@1 | pass^5 |
 |---|---|---|---|

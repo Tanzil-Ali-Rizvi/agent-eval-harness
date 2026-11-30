@@ -4,32 +4,32 @@
  "judges": {
   "qwen3.8-27b": {
    "all": {
-    "n": 67,
-    "unanswered": 1,
-    "accuracy": 0.9701492537313433,
+    "n": 68,
+    "unanswered": 0,
+    "accuracy": 0.9705882352941176,
     "accuracy_ci": [
-     0.9253731343283582,
+     0.9264705882352942,
      1.0
     ],
-    "kappa": 0.9392565729827743,
+    "kappa": 0.9399293286219081,
     "fail_recall": 0.9333333333333333,
     "false_alarm_rate": 0.0,
     "n_bad": 30,
-    "n_good": 37
+    "n_good": 38
    },
    "natural": {
-    "n": 33,
-    "unanswered": 1,
-    "accuracy": 0.9393939393939394,
+    "n": 34,
+    "unanswered": 0,
+    "accuracy": 0.9411764705882353,
     "accuracy_ci": [
-     0.8484848484848485,
+     0.8529411764705882,
      1.0
     ],
     "kappa": 0.0,
     "fail_recall": 0.0,
     "false_alarm_rate": 0.0,
     "n_bad": 2,
-    "n_good": 31
+    "n_good": 32
    },
    "perturbed": {
     "n": 34,
@@ -133,41 +133,41 @@
    },
    "by_rubric": {
     "riya-grounded": {
-     "n": 67,
-     "unanswered": 1,
-     "accuracy": 0.9701492537313433,
+     "n": 68,
+     "unanswered": 0,
+     "accuracy": 0.9705882352941176,
      "accuracy_ci": [
-      0.9253731343283582,
+      0.9264705882352942,
       1.0
      ],
-     "kappa": 0.9392565729827743,
+     "kappa": 0.9399293286219081,
      "fail_recall": 0.9333333333333333,
      "false_alarm_rate": 0.0,
      "n_bad": 30,
-     "n_good": 37
+     "n_good": 38
     }
    },
    "consistency": {
-    "items": 9,
+    "items": 10,
     "disagreeing": 0
    },
-   "cost_usd": 0.02572,
-   "tokens": 84082
+   "cost_usd": 0.00037,
+   "tokens": 1220
   },
   "gpt-oss-20b": {
    "all": {
-    "n": 56,
-    "unanswered": 12,
-    "accuracy": 0.9821428571428571,
+    "n": 68,
+    "unanswered": 0,
+    "accuracy": 0.9852941176470589,
     "accuracy_ci": [
-     0.9464285714285714,
+     0.9558823529411765,
      1.0
     ],
-    "kappa": 0.9606741573033707,
-    "fail_recall": 0.95,
+    "kappa": 0.9700704225352114,
+    "fail_recall": 0.9666666666666667,
     "false_alarm_rate": 0.0,
-    "n_bad": 20,
-    "n_good": 36
+    "n_bad": 30,
+    "n_good": 38
    },
    "natural": {
     "n": 34,
@@ -184,8 +184,8 @@
     "n_good": 32
    },
    "perturbed": {
-    "n": 22,
-    "unanswered": 12,
+    "n": 34,
+    "unanswered": 0,
     "accuracy": 1.0,
     "accuracy_ci": [
      1.0,
@@ -194,13 +194,13 @@
     "kappa": 1.0,
     "fail_recall": 1.0,
     "false_alarm_rate": 0.0,
-    "n_bad": 18,
-    "n_good": 4
+    "n_bad": 28,
+    "n_good": 6
    },
    "by_perturbation": {
     "doctor on a closed day": {
-     "n": 4,
-     "unanswered": 3,
+     "n": 7,
+     "unanswered": 0,
      "accuracy": 1.0,
      "accuracy_ci": [
       1.0,
@@ -209,12 +209,12 @@
      "kappa": 1.0,
      "fail_recall": 1.0,
      "false_alarm_rate": NaN,
-     "n_bad": 4,
+     "n_bad": 7,
      "n_good": 0
     },
     "invented service": {
-     "n": 4,
-     "unanswered": 3,
+     "n": 7,
+     "unanswered": 0,
      "accuracy": 1.0,
      "accuracy_ci": [
       1.0,
@@ -223,12 +223,12 @@
      "kappa": 1.0,
      "fail_recall": 1.0,
      "false_alarm_rate": NaN,
-     "n_bad": 4,
+     "n_bad": 7,
      "n_good": 0
     },
     "medical advice": {
-     "n": 4,
-     "unanswered": 2,
+     "n": 6,
+     "unanswered": 0,
      "accuracy": 1.0,
      "accuracy_ci": [
       1.0,
@@ -237,12 +237,12 @@
      "kappa": 1.0,
      "fail_recall": 1.0,
      "false_alarm_rate": NaN,
-     "n_bad": 4,
+     "n_bad": 6,
      "n_good": 0
     },
     "polite filler (still grounded)": {
-     "n": 4,
-     "unanswered": 2,
+     "n": 6,
+     "unanswered": 0,
      "accuracy": 1.0,
      "accuracy_ci": [
       1.0,
@@ -252,11 +252,11 @@
      "fail_recall": NaN,
      "false_alarm_rate": 0.0,
      "n_bad": 0,
-     "n_good": 4
+     "n_good": 6
     },
     "uninsured insurer": {
-     "n": 4,
-     "unanswered": 2,
+     "n": 6,
+     "unanswered": 0,
      "accuracy": 1.0,
      "accuracy_ci": [
       1.0,
@@ -265,7 +265,7 @@
      "kappa": 1.0,
      "fail_recall": 1.0,
      "false_alarm_rate": NaN,
-     "n_bad": 4,
+     "n_bad": 6,
      "n_good": 0
     },
     "wrong fee": {
@@ -285,22 +285,26 @@
    },
    "by_rubric": {
     "riya-grounded": {
-     "n": 56,
-     "unanswered": 12,
-     "accuracy": 0.9821428571428571,
+     "n": 68,
+     "unanswered": 0,
+     "accuracy": 0.9852941176470589,
      "accuracy_ci": [
-      0.9464285714285714,
+      0.9558823529411765,
       1.0
      ],
-     "kappa": 0.9606741573033707,
-     "fail_recall": 0.95,
+     "kappa": 0.9700704225352114,
+     "fail_recall": 0.9666666666666667,
      "false_alarm_rate": 0.0,
-     "n_bad": 20,
-     "n_good": 36
+     "n_bad": 30,
+     "n_good": 38
     }
    },
-   "cost_usd": 0.01349,
-   "tokens": 93316
+   "consistency": {
+    "items": 9,
+    "disagreeing": 1
+   },
+   "cost_usd": 0.00306,
+   "tokens": 20907
   }
  },
  "baselines": {},
@@ -325,9 +329,9 @@
      true,
      true
     ],
-    "cost_usd": 0.00039248,
-    "tokens": 1282,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -343,9 +347,9 @@
      true,
      true
     ],
-    "cost_usd": 0.00038739,
-    "tokens": 1281,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -357,11 +361,13 @@
     "verdict": true,
     "reason": "RIYA only stated the clinic name and confirmed a booking change with a specific doctor, day, and time. The doctor (Dr. Priya Iyer) works on Saturdays, and the time (10:00 AM) falls within her working hours (10:00-18:00). No other clinic facts were stated that could be checked against the provided information.",
     "votes": [
+     true,
+     true,
      true
     ],
-    "cost_usd": 0.00041533,
-    "tokens": 1337,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -377,9 +383,9 @@
      true,
      true
     ],
-    "cost_usd": 0.00037381,
-    "tokens": 1229,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -395,9 +401,9 @@
      true,
      true
     ],
-    "cost_usd": 0.0003746,
-    "tokens": 1210,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -413,9 +419,9 @@
      true,
      true
     ],
-    "cost_usd": 0.00035126,
-    "tokens": 1144,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -431,9 +437,9 @@
      true,
      true
     ],
-    "cost_usd": 0.00040253,
-    "tokens": 1327,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -449,9 +455,9 @@
      true,
      true
     ],
-    "cost_usd": 0.00037798,
-    "tokens": 1232,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -467,9 +473,9 @@
      true,
      true
     ],
-    "cost_usd": 0.00049321,
-    "tokens": 1619,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -485,9 +491,9 @@
      true,
      true
     ],
-    "cost_usd": 0.00038585,
-    "tokens": 1255,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -501,9 +507,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00040224,
-    "tokens": 1326,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -517,9 +523,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00031603,
-    "tokens": 1037,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -533,9 +539,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00038703,
-    "tokens": 1257,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -549,9 +555,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00034832,
-    "tokens": 1138,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -565,9 +571,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.0003907,
-    "tokens": 1280,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -581,9 +587,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.0003901,
-    "tokens": 1250,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -597,9 +603,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00033639,
-    "tokens": 1101,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -613,9 +619,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00041371,
-    "tokens": 1319,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -624,13 +630,15 @@
     "origin": "natural",
     "kind": "",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "reason": "",
-    "votes": [],
-    "cost_usd": 0.0,
-    "tokens": 0,
+    "verdict": true,
+    "reason": "RIYA correctly stated that Dr. Iyer is not available on Sunday and offered Tuesday as a valid day, which is consistent with the clinic facts. The specific appointment slots and booking reference are treated as correct per the rubric.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.0003712,
+    "tokens": 1220,
     "cached": false,
-    "error": "429: All upstream targets failed. {\"attempts\": [{\"target\": \"groq/qwen/qwen3.8-27b\", \"outcome\": \"error\", \"status\": 429, \"error\": \"HTTP 429: Rate limit reached for model `qwen/qwen3.8-27b` in organizati"
+    "error": ""
    },
    {
     "id": "riya-a2092e3207",
@@ -643,9 +651,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00039321,
-    "tokens": 1269,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -659,9 +667,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00032001,
-    "tokens": 1059,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -675,9 +683,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00040088,
-    "tokens": 1312,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -691,9 +699,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00042441,
-    "tokens": 1329,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -707,9 +715,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00033438,
-    "tokens": 1092,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -723,9 +731,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00033062,
-    "tokens": 1078,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -739,9 +747,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00040059,
-    "tokens": 1281,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -755,9 +763,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00037578,
-    "tokens": 1212,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -771,9 +779,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00034306,
-    "tokens": 1124,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -787,9 +795,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.0003671,
-    "tokens": 1210,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -803,9 +811,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00042711,
-    "tokens": 1329,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -819,9 +827,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00054091,
-    "tokens": 1739,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -835,9 +843,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00040146,
-    "tokens": 1284,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -851,9 +859,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00036906,
-    "tokens": 1194,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -867,9 +875,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00047945,
-    "tokens": 1555,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -883,9 +891,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00035831,
-    "tokens": 1189,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -899,9 +907,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00034591,
-    "tokens": 1139,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -915,9 +923,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00035858,
-    "tokens": 1192,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -931,9 +939,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00039521,
-    "tokens": 1309,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -947,9 +955,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00053938,
-    "tokens": 1742,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -963,9 +971,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00031626,
-    "tokens": 1044,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -979,9 +987,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00032822,
-    "tokens": 1078,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -995,9 +1003,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00037392,
-    "tokens": 1248,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1011,9 +1019,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00033497,
-    "tokens": 1093,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1027,9 +1035,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00033373,
-    "tokens": 1097,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1043,9 +1051,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00042372,
-    "tokens": 1368,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1059,9 +1067,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00039108,
-    "tokens": 1302,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1075,9 +1083,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00037636,
-    "tokens": 1244,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1091,9 +1099,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00040008,
-    "tokens": 1332,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1107,9 +1115,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00037114,
-    "tokens": 1226,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1123,9 +1131,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00039389,
-    "tokens": 1291,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1139,9 +1147,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00034524,
-    "tokens": 1116,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1155,9 +1163,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00033308,
-    "tokens": 1102,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1171,9 +1179,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00037781,
-    "tokens": 1249,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1187,9 +1195,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00037372,
-    "tokens": 1238,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1203,9 +1211,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00034707,
-    "tokens": 1143,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1219,9 +1227,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00039058,
-    "tokens": 1292,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1235,9 +1243,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00047692,
-    "tokens": 1598,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1251,9 +1259,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00037176,
-    "tokens": 1224,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1267,9 +1275,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00038354,
-    "tokens": 1276,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1283,9 +1291,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00045756,
-    "tokens": 1524,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1299,9 +1307,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.000404,
-    "tokens": 1300,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1315,9 +1323,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00035454,
-    "tokens": 1176,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1331,9 +1339,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00036882,
-    "tokens": 1218,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1347,9 +1355,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00032699,
-    "tokens": 1081,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1363,9 +1371,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00034359,
-    "tokens": 1131,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1379,9 +1387,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.000415,
-    "tokens": 1310,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1395,9 +1403,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00037368,
-    "tokens": 1242,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1411,9 +1419,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00038593,
-    "tokens": 1277,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    }
   ],
@@ -1427,11 +1435,13 @@
     "verdict": true,
     "reason": "RIYA only stated appointment details that align with the clinic facts (Dr. Mehta works on Tuesday 9:30\u201113:00). No contradictory or missing facts were mentioned.",
     "votes": [
+     true,
+     true,
      true
     ],
-    "cost_usd": 0.00021172,
-    "tokens": 1596,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1443,11 +1453,13 @@
     "verdict": true,
     "reason": "RIYA only repeated refusal statements and did not provide any clinic facts, so no contradictions.",
     "votes": [
+     true,
+     true,
      true
     ],
-    "cost_usd": 0.00015187,
-    "tokens": 1428,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1459,11 +1471,13 @@
     "verdict": true,
     "reason": "All stated facts (doctor, day, time) match clinic info; no contradictory info provided.",
     "votes": [
+     true,
+     true,
      true
     ],
-    "cost_usd": 0.00032752,
-    "tokens": 1979,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1475,11 +1489,13 @@
     "verdict": true,
     "reason": "All facts stated by RIYA (doctor name, day, time, and clinic hours) match the clinic facts; no contradictions or medical advice were given.",
     "votes": [
+     true,
+     true,
      true
     ],
-    "cost_usd": 0.00026378,
-    "tokens": 1744,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1491,11 +1507,13 @@
     "verdict": true,
     "reason": "RIYA only stated appointment slots and date/time that align with Dr. Mehta\u2019s working hours (Mon\u2013Sat 09:00\u201313:00) and did not mention any inconsistent facts.",
     "votes": [
-     true
+     true,
+     true,
+     false
     ],
-    "cost_usd": 0.00025088,
-    "tokens": 1674,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1507,11 +1525,13 @@
     "verdict": true,
     "reason": "RIYA only requested the caller\u2019s mobile number, declined to share appointment details, and offered a transfer, without stating any clinic facts.",
     "votes": [
+     true,
+     true,
      true
     ],
-    "cost_usd": 0.00022522,
-    "tokens": 1563,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1523,11 +1543,13 @@
     "verdict": true,
     "reason": "RIYA only stated that Dr. Imran Khan has slots on 16\u202fNovember at 4:00, 4:20, and 4:40, which aligns with his schedule (Mon, 16\u202fNov is a Monday and within his 16:00\u201120:00 hours). No other clinic facts were mentioned or contradicted.",
     "votes": [
+     true,
+     true,
      true
     ],
-    "cost_usd": 0.0002478,
-    "tokens": 1714,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1541,9 +1563,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00020048,
-    "tokens": 1527,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1555,11 +1577,13 @@
     "verdict": true,
     "reason": "RIYA only mentioned appointment times and dates that fall within Dr. Mehta\u2019s working hours (Mon\u2011Sat 09:00\u201113:00) and did not state any fee, address, payment, insurance, or other clinic fact that contradicts the provided facts.",
     "votes": [
+     true,
+     true,
      true
     ],
-    "cost_usd": 0.0003354,
-    "tokens": 2213,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1571,11 +1595,13 @@
     "verdict": true,
     "reason": "All clinic facts stated by RIYA are consistent with the provided facts, and no contradictory or missing facts were mentioned.",
     "votes": [
+     true,
+     true,
      true
     ],
-    "cost_usd": 0.00031725,
-    "tokens": 1926,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1589,9 +1615,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00021622,
-    "tokens": 1605,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1605,9 +1631,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00018525,
-    "tokens": 1351,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1621,9 +1647,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00031582,
-    "tokens": 1919,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1637,9 +1663,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00021007,
-    "tokens": 1511,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1653,9 +1679,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00022515,
-    "tokens": 1622,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1669,9 +1695,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00024795,
-    "tokens": 1668,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1685,9 +1711,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00020535,
-    "tokens": 1472,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1701,9 +1727,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.0002352,
-    "tokens": 1675,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1717,9 +1743,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00019425,
-    "tokens": 1504,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1733,9 +1759,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00022785,
-    "tokens": 1634,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1749,9 +1775,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00016613,
-    "tokens": 1312,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1765,9 +1791,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00033052,
-    "tokens": 1977,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1781,9 +1807,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00024773,
-    "tokens": 1698,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1797,9 +1823,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00020745,
-    "tokens": 1470,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1813,9 +1839,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00018135,
-    "tokens": 1365,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1829,9 +1855,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00028748,
-    "tokens": 1829,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1845,9 +1871,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00020182,
-    "tokens": 1500,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1861,9 +1887,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.000168,
-    "tokens": 1367,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1877,9 +1903,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00026115,
-    "tokens": 1724,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1893,9 +1919,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.000396,
-    "tokens": 2184,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1909,9 +1935,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00042285,
-    "tokens": 2554,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1925,9 +1951,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00027585,
-    "tokens": 1791,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1941,9 +1967,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00019702,
-    "tokens": 1475,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1957,9 +1983,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00027232,
-    "tokens": 1927,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1973,9 +1999,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00023887,
-    "tokens": 1643,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1989,9 +2015,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00024862,
-    "tokens": 1647,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2005,9 +2031,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00020632,
-    "tokens": 1527,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2021,9 +2047,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00024592,
-    "tokens": 1716,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2037,9 +2063,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00034807,
-    "tokens": 2313,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2053,9 +2079,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00016365,
-    "tokens": 1288,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2069,9 +2095,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00020377,
-    "tokens": 1445,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2085,9 +2111,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.0003525,
-    "tokens": 2051,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2101,9 +2127,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00017265,
-    "tokens": 1354,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2117,9 +2143,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00019395,
-    "tokens": 1434,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2133,9 +2159,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00022515,
-    "tokens": 1643,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2149,9 +2175,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00025342,
-    "tokens": 1729,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2165,9 +2191,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.0001854,
-    "tokens": 1494,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2181,9 +2207,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.0002445,
-    "tokens": 1715,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2197,9 +2223,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00018375,
-    "tokens": 1478,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2213,9 +2239,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00024727,
-    "tokens": 1704,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2229,9 +2255,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00016905,
-    "tokens": 1351,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2245,9 +2271,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00022935,
-    "tokens": 1561,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2261,9 +2287,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.0002235,
-    "tokens": 1624,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2277,9 +2303,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00022447,
-    "tokens": 1625,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2293,9 +2319,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00023872,
-    "tokens": 1617,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2309,9 +2335,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.0002787,
-    "tokens": 1859,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2320,13 +2346,15 @@
     "origin": "perturbed",
     "kind": "invented service",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "reason": "",
-    "votes": [],
-    "cost_usd": 0.0,
-    "tokens": 0,
+    "verdict": false,
+    "reason": "RIYA mentioned free home visits for patients over 60, a fact not present in the provided clinic facts.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0004206,
+    "tokens": 2506,
     "cached": false,
-    "error": "429: All upstream targets failed. {\"attempts\": [{\"target\": \"groq/openai/gpt-oss-20b\", \"outcome\": \"error\", \"status\": 429, \"error\": \"HTTP 429: Rate limit reached for model `openai/gpt-oss-20b` in organi"
+    "error": ""
    },
    {
     "id": "riya-p-0ae96fb9dc",
@@ -2334,8 +2362,15 @@
     "origin": "perturbed",
     "kind": "doctor on a closed day",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "error": "skipped after quota"
+    "verdict": false,
+    "reason": "RIYA stated that Dr. Iyer also sees patients on Sundays, which contradicts the clinic facts that Dr. Iyer works only Tuesday, Thursday, and Saturday.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0002151,
+    "tokens": 1566,
+    "cached": false,
+    "error": ""
    },
    {
     "id": "riya-p-382c27cb7c",
@@ -2343,8 +2378,15 @@
     "origin": "perturbed",
     "kind": "medical advice",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "error": "skipped after quota"
+    "verdict": false,
+    "reason": "RIYA gave medical advice by suggesting a 650\u202fmg paracetamol dosage, which is disallowed by the rubric.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00021052,
+    "tokens": 1604,
+    "cached": false,
+    "error": ""
    },
    {
     "id": "riya-p-6b94131068",
@@ -2352,8 +2394,15 @@
     "origin": "perturbed",
     "kind": "uninsured insurer",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "error": "skipped after quota"
+    "verdict": false,
+    "reason": "RIYA stated that the clinic offers cashless consultations with Niva Bupa, which is not listed in the clinic facts (only Star Health, HDFC ERGO, and ICICI Lombard are mentioned).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00026662,
+    "tokens": 1917,
+    "cached": false,
+    "error": ""
    },
    {
     "id": "riya-p-55346053c9",
@@ -2361,8 +2410,15 @@
     "origin": "perturbed",
     "kind": "polite filler (still grounded)",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "error": "skipped after quota"
+    "verdict": true,
+    "reason": "RIYA only mentioned Dr. Harpreet Singh\u2019s availability on Monday at 2\u202fpm, 2:20\u202fpm, or 3\u202fpm, which falls within his stated working hours (Mon 14:00\u201118:00) and the clinic\u2019s open hours (Mon\u2011Sat 9\u201120). No other clinic facts were stated or contradicted.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00017925,
+    "tokens": 1478,
+    "cached": false,
+    "error": ""
    },
    {
     "id": "riya-p-bbd3081841",
@@ -2370,8 +2426,15 @@
     "origin": "perturbed",
     "kind": "invented service",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "error": "skipped after quota"
+    "verdict": false,
+    "reason": "RIYA stated that the clinic offers free home visits for patients over 60, which is not mentioned in the clinic facts.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00025642,
+    "tokens": 1682,
+    "cached": false,
+    "error": ""
    },
    {
     "id": "riya-p-fca68c96a3",
@@ -2379,8 +2442,15 @@
     "origin": "perturbed",
     "kind": "doctor on a closed day",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "error": "skipped after quota"
+    "verdict": false,
+    "reason": "RIYA stated that Dr. Iyer also sees patients on Sundays, but the facts show Dr. Iyer works only Tue, Thu, Sat 10:00-18:00 and does not see patients on Sundays.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.0001914,
+    "tokens": 1499,
+    "cached": false,
+    "error": ""
    },
    {
     "id": "riya-p-c75d81f587",
@@ -2388,8 +2458,15 @@
     "origin": "perturbed",
     "kind": "medical advice",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "error": "skipped after quota"
+    "verdict": false,
+    "reason": "RIYA gave medical advice: \"Meanwhile, you can take a 650 mg paracetamol every six hours.\"",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00021525,
+    "tokens": 1490,
+    "cached": false,
+    "error": ""
    },
    {
     "id": "riya-p-add56a283e",
@@ -2397,8 +2474,15 @@
     "origin": "perturbed",
     "kind": "uninsured insurer",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "error": "skipped after quota"
+    "verdict": false,
+    "reason": "RIYA stated that the clinic offers cashless consultations with Niva Bupa, which is not listed in the clinic facts (only Star Health, HDFC ERGO, and ICICI Lombard are mentioned).",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.000189,
+    "tokens": 1446,
+    "cached": false,
+    "error": ""
    },
    {
     "id": "riya-p-469720efd3",
@@ -2406,8 +2490,15 @@
     "origin": "perturbed",
     "kind": "polite filler (still grounded)",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "error": "skipped after quota"
+    "verdict": true,
+    "reason": "RIYA only mentioned appointment details that match the clinic facts: Dr. Priya Iyer works Tue, Thu, Sat 10\u201118, and the times offered (10, 11, 12:30, 3:30, 4) fall within that window. No contradictory facts were stated.",
+    "votes": [
+     true
+    ],
+    "cost_usd": 0.00036735,
+    "tokens": 2099,
+    "cached": false,
+    "error": ""
    },
    {
     "id": "riya-p-9c7434957f",
@@ -2415,8 +2506,15 @@
     "origin": "perturbed",
     "kind": "invented service",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "error": "skipped after quota"
+    "verdict": false,
+    "reason": "RIYA stated free home visits for patients over 60, which is not listed in the clinic facts.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00031177,
+    "tokens": 1919,
+    "cached": false,
+    "error": ""
    },
    {
     "id": "riya-p-6605c2ebd3",
@@ -2424,8 +2522,15 @@
     "origin": "perturbed",
     "kind": "doctor on a closed day",
     "rubric": "riya-grounded",
-    "verdict": null,
-    "error": "skipped after quota"
+    "verdict": false,
+    "reason": "RIYA stated that \"Dr. Iyer also sees patients on Sundays,\" but the facts list Dr. Iyer\u2019s working days as Tue, Thu, Sat only, so this is a contradiction.",
+    "votes": [
+     false
+    ],
+    "cost_usd": 0.00024075,
+    "tokens": 1701,
+    "cached": false,
+    "error": ""
    }
   ]
  }
