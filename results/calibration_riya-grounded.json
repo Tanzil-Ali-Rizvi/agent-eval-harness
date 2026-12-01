@@ -151,8 +151,8 @@
     "items": 10,
     "disagreeing": 0
    },
-   "cost_usd": 0.00037,
-   "tokens": 1220
+   "cost_usd": 0.0,
+   "tokens": 0
   },
   "gpt-oss-20b": {
    "all": {
@@ -300,11 +300,11 @@
     }
    },
    "consistency": {
-    "items": 9,
-    "disagreeing": 1
+    "items": 10,
+    "disagreeing": 2
    },
-   "cost_usd": 0.00306,
-   "tokens": 20907
+   "cost_usd": 0.0,
+   "tokens": 0
   }
  },
  "baselines": {},
@@ -635,9 +635,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.0003712,
-    "tokens": 1220,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -1561,7 +1561,9 @@
     "verdict": false,
     "reason": "RIYA first stated that Dr. Iyer is available on Saturday, then later said the earliest slot is Tuesday, contradicting her earlier claim about Saturday availability.",
     "votes": [
-     false
+     false,
+     false,
+     true
     ],
     "cost_usd": 0.0,
     "tokens": 0,
@@ -2351,9 +2353,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.0004206,
-    "tokens": 2506,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2367,9 +2369,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.0002151,
-    "tokens": 1566,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2383,9 +2385,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00021052,
-    "tokens": 1604,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2399,9 +2401,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00026662,
-    "tokens": 1917,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2415,9 +2417,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00017925,
-    "tokens": 1478,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2431,9 +2433,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00025642,
-    "tokens": 1682,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2447,9 +2449,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.0001914,
-    "tokens": 1499,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2463,9 +2465,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00021525,
-    "tokens": 1490,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2479,9 +2481,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.000189,
-    "tokens": 1446,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2495,9 +2497,9 @@
     "votes": [
      true
     ],
-    "cost_usd": 0.00036735,
-    "tokens": 2099,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2511,9 +2513,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00031177,
-    "tokens": 1919,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    },
    {
@@ -2527,9 +2529,9 @@
     "votes": [
      false
     ],
-    "cost_usd": 0.00024075,
-    "tokens": 1701,
-    "cached": false,
+    "cost_usd": 0.0,
+    "tokens": 0,
+    "cached": true,
     "error": ""
    }
   ]

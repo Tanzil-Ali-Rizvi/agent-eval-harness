@@ -21,4 +21,4 @@ Edited copies graded correctly, by edit (FAIL expected unless the edit says stil
 Self-consistency (3 independent verdicts per item):
 
 - qwen3.8-27b: verdicts disagreed on 0 of 10 items
-- gpt-oss-20b: verdicts disagreed on 1 of 9 items
+- gpt-oss-20b: verdicts disagreed on 2 of 10 items

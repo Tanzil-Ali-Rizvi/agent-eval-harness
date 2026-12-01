@@ -36,7 +36,7 @@
    "agent": "voice-receptionist (Riya)",
    "version": ""
   },
-  "updated": "2026-11-30T02:42:38Z",
+  "updated": "2026-12-01T09:56:08Z",
   "complete": true,
   "recorded": 90,
   "expected": 90
@@ -668,7 +668,7 @@
    }
   },
   "cost_usd": 0.24742,
-  "judge_cost_usd": 0.02625,
+  "judge_cost_usd": 0.0,
   "tokens": 1236695,
   "cost_per_trial": 0.002749111111111111,
   "tokens_per_trial": 13741.055555555555,
